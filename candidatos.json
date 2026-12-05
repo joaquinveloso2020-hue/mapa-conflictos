@@ -1,0 +1,50 @@
+{
+ "cand-DEU": {
+  "id": "cand-DEU",
+  "pais": "DEU",
+  "nombre": "Actividad armada reportada en Alemania",
+  "estado": "respaldo_suficiente",
+  "primera_deteccion": "2026-12-05T09:15:45.461388+00:00",
+  "ultima_deteccion": "2026-12-05T18:11:03.389280+00:00",
+  "senal_gdelt_dominios": 39,
+  "senal_gdelt_franjas": 23,
+  "origenes_independientes": 8,
+  "origenes_extranjeros": 5,
+  "dias_con_cobertura": 2,
+  "articulos": [
+   "07e7848eb8920875",
+   "9d0e1cabe2fc3f8c",
+   "4cb334c28323059b",
+   "7fdb61e411e3bc3a",
+   "9be9d9f72176f46d",
+   "e2ecfae9f2f996de",
+   "6a6567a3254e2784",
+   "f6d409e14f4d5f73"
+  ],
+  "reglas": "Señal GDELT: 39 dominios en 23 franjas; artículos: 8 orígenes (5 de otros países) en 2 día(s)."
+ },
+ "cand-BGD": {
+  "id": "cand-BGD",
+  "pais": "BGD",
+  "nombre": "Actividad armada reportada en Bangladés",
+  "estado": "respaldo_suficiente",
+  "primera_deteccion": "2026-12-05T01:18:01.369233+00:00",
+  "ultima_deteccion": "2026-12-05T18:11:03.389280+00:00",
+  "senal_gdelt_dominios": 14,
+  "senal_gdelt_franjas": 15,
+  "origenes_independientes": 6,
+  "origenes_extranjeros": 3,
+  "dias_con_cobertura": 2,
+  "articulos": [
+   "bc3207406a8c9d23",
+   "19cbe02a88ffd1d1",
+   "3645964503bcc9c5",
+   "64850b3e58c1dec6",
+   "33b41933924123cc",
+   "e269afc834a677c0",
+   "dfcf162f1d62ed9e",
+   "52f2855bbbcfb3df"
+  ],
+  "reglas": "Señal GDELT: 14 dominios en 15 franjas; artículos: 6 orígenes (3 de otros países) en 2 día(s)."
+ }
+}
