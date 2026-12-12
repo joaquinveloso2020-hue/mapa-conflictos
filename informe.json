@@ -1,0 +1,204 @@
+{
+ "generado": "2026-12-12T03:48:06.453929+00:00",
+ "ciclo_id": "202612120348",
+ "advertencias": [
+  "3862 titulares de GDELT en otros idiomas no se tradujeron por el tope del ciclo",
+  "1 de 53 feeds RSS fallaron en este ciclo.",
+  "Sin modelo de traducción para: guj, hy, isl, ka, mal, ne, pan, sr, te"
+ ],
+ "errores": [],
+ "etapas": {
+  "reglas": {
+   "ok": true,
+   "segundos": 0.0
+  },
+  "modelos": {
+   "ok": true,
+   "segundos": 0.0
+  },
+  "rss": {
+   "ok": true,
+   "segundos": 4.0
+  },
+  "gdelt": {
+   "ok": true,
+   "segundos": 4.8
+  },
+  "incorporar": {
+   "ok": true,
+   "segundos": 0.1
+  },
+  "pivote_ingles": {
+   "ok": true,
+   "segundos": 46.9
+  },
+  "pivote_es_en": {
+   "ok": true,
+   "segundos": 23.6
+  },
+  "clasificar": {
+   "ok": true,
+   "segundos": 12.6
+  },
+  "traducir_espanol": {
+   "ok": true,
+   "segundos": 28.9
+  },
+  "enriquecer": {
+   "ok": true,
+   "segundos": 0.3
+  },
+  "agrupar": {
+   "ok": true,
+   "segundos": 0.3
+  },
+  "vistas": {
+   "ok": true,
+   "segundos": 0.1
+  },
+  "descubrir": {
+   "ok": true,
+   "segundos": 0.0
+  },
+  "traducir_candidatos": {
+   "ok": true,
+   "segundos": 0.4
+  },
+  "elecciones": {
+   "ok": true,
+   "segundos": 0.3
+  },
+  "telegram": {
+   "ok": true,
+   "segundos": 0.1
+  },
+  "publicar": {
+   "ok": true,
+   "segundos": 0.1
+  }
+ },
+ "gdelt": {
+  "ultimo_archivo": "20261212033000",
+  "archivos_ok": 32,
+  "archivos_pendientes": 12,
+  "archivos_faltantes": 0,
+  "registros_gkg": 14154,
+  "filas_invalidas": 0,
+  "errores": [],
+  "cita": "The GDELT Project (https://www.gdeltproject.org/)"
+ },
+ "ciclo_ok": true,
+ "ultimo_exito": "2026-12-12T03:48:06.453929+00:00",
+ "resumen_fuentes": {
+  "total": 53,
+  "ok": 52,
+  "error": 1,
+  "bloqueadas": 0
+ },
+ "traduccion": {
+  "motor": "Argos Translate (modelos abiertos ejecutados localmente)",
+  "traducidos": 2839,
+  "desde_cache": 19,
+  "fallidos": 0,
+  "sin_modelo": [
+   "guj",
+   "hy",
+   "isl",
+   "ka",
+   "mal",
+   "ne",
+   "pan",
+   "sr",
+   "te"
+  ],
+  "errores": [],
+  "modelos_instalados": [
+   "ar_en",
+   "bg_en",
+   "bn_en",
+   "ca_en",
+   "cs_en",
+   "da_en",
+   "de_en",
+   "el_en",
+   "en_es",
+   "es_en",
+   "et_en",
+   "fa_en",
+   "fi_en",
+   "fr_en",
+   "gl_en",
+   "he_en",
+   "hi_en",
+   "hu_en",
+   "id_en",
+   "it_en",
+   "ja_en",
+   "ko_en",
+   "lt_en",
+   "lv_en",
+   "ms_en",
+   "nb_en",
+   "nl_en",
+   "pl_en",
+   "pt_en",
+   "pt_es",
+   "ro_en",
+   "ru_en",
+   "sk_en",
+   "sl_en",
+   "sq_en",
+   "sv_en",
+   "sw_en",
+   "th_en",
+   "tr_en",
+   "uk_en",
+   "ur_en",
+   "vi_en",
+   "zh_en"
+  ]
+ },
+ "articulos_nuevos": 8269,
+ "articulos_asignados": 381,
+ "eventos_72h": 1771,
+ "conflictos_registro": 50,
+ "elecciones": {
+  "actualizado": "2026-12-12T03:48:06.453929+00:00",
+  "consultado": true,
+  "proximas": 51,
+  "sin_ubicar": [
+   "Transnistria"
+  ],
+  "duplicados_omitidos": 0,
+  "errores": []
+ },
+ "telegram": {
+  "configurado": false,
+  "vinculado": false,
+  "enviados_ciclo": 0,
+  "errores": []
+ },
+ "duracion_s": 122.4,
+ "publicado": {
+  "eventos": 1354,
+  "articulos": 1911,
+  "candidatos": 3,
+  "elecciones": 51
+ },
+ "fuentes_con_error": [
+  {
+   "id": "premium-times",
+   "nombre": "Premium Times (Nigeria)",
+   "tipo": "medio",
+   "idioma": "en",
+   "pais": "NGA",
+   "propiedad": "privada",
+   "licencia": "rss_editor",
+   "extracto": true,
+   "estado": "error",
+   "ultimo_ok": "2026-12-11T10:36:05.410880+00:00",
+   "error": "feed ilegible: <unknown>:38:2: mismatched tag",
+   "items": 15
+  }
+ ]
+}

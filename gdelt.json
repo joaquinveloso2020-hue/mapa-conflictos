@@ -1,0 +1,5158 @@
+{
+ "procesados": {
+  "export": {
+   "20261210043000": "ok",
+   "20261210041500": "ok",
+   "20261210040000": "ok",
+   "20261210193000": "ok",
+   "20261210191500": "ok",
+   "20261210190000": "ok",
+   "20261210184500": "ok",
+   "20261210183000": "ok",
+   "20261210181500": "ok",
+   "20261210180000": "ok",
+   "20261210174500": "ok",
+   "20261211103000": "ok",
+   "20261211101500": "ok",
+   "20261211100000": "ok",
+   "20261211094500": "ok",
+   "20261211093000": "ok",
+   "20261211091500": "ok",
+   "20261211090000": "ok",
+   "20261211084500": "ok",
+   "20261212030000": "ok",
+   "20261212024500": "ok",
+   "20261212023000": "ok",
+   "20261212021500": "ok",
+   "20261212020000": "ok",
+   "20261212014500": "ok",
+   "20261212013000": "ok",
+   "20261212011500": "ok"
+  },
+  "gkg": {
+   "20261210043000": "ok",
+   "20261210041500": "ok",
+   "20261210040000": "ok",
+   "20261210200000": "ok",
+   "20261210194500": "ok",
+   "20261210193000": "ok",
+   "20261210191500": "ok",
+   "20261210190000": "ok",
+   "20261210184500": "ok",
+   "20261210183000": "ok",
+   "20261210181500": "ok",
+   "20261211103000": "ok",
+   "20261211101500": "ok",
+   "20261211100000": "ok",
+   "20261211094500": "ok",
+   "20261211093000": "ok",
+   "20261211091500": "ok",
+   "20261211090000": "ok",
+   "20261211084500": "ok",
+   "20261212033000": "ok",
+   "20261212031500": "ok",
+   "20261212030000": "ok",
+   "20261212024500": "ok",
+   "20261212023000": "ok",
+   "20261212021500": "ok",
+   "20261212020000": "ok",
+   "20261212014500": "ok"
+  },
+  "t_export": {
+   "20261210191500": "ok",
+   "20261210190000": "ok",
+   "20261210184500": "ok",
+   "20261210183000": "ok",
+   "20261210181500": "ok",
+   "20261210180000": "ok",
+   "20261210174500": "ok",
+   "20261210173000": "ok",
+   "20261211103000": "ok",
+   "20261211101500": "ok",
+   "20261211100000": "ok",
+   "20261211094500": "ok",
+   "20261211093000": "ok",
+   "20261211091500": "ok",
+   "20261211090000": "ok",
+   "20261211084500": "ok",
+   "20261212024500": "ok",
+   "20261212023000": "ok",
+   "20261212021500": "ok",
+   "20261212020000": "ok",
+   "20261212014500": "ok",
+   "20261212013000": "ok",
+   "20261212011500": "ok",
+   "20261212010000": "ok"
+  },
+  "t_gkg": {
+   "20261210191500": "ok",
+   "20261210190000": "ok",
+   "20261210184500": "ok",
+   "20261210183000": "ok",
+   "20261210181500": "ok",
+   "20261210180000": "ok",
+   "20261210174500": "ok",
+   "20261210173000": "ok",
+   "20261211103000": "ok",
+   "20261211101500": "ok",
+   "20261211100000": "ok",
+   "20261211094500": "ok",
+   "20261211093000": "ok",
+   "20261211091500": "ok",
+   "20261211090000": "ok",
+   "20261211084500": "ok",
+   "20261212024500": "ok",
+   "20261212023000": "ok",
+   "20261212021500": "ok",
+   "20261212020000": "ok",
+   "20261212014500": "ok",
+   "20261212013000": "ok",
+   "20261212011500": "ok",
+   "20261212010000": "ok"
+  }
+ },
+ "descubrimiento": {
+  "20261209133000": {
+   "ZAF": [
+    "ecr.co.za",
+    "enca.com"
+   ],
+   "DEU": [
+    "finanznachrichten.de"
+   ],
+   "GBR": [
+    "aol.co.uk",
+    "thenationalnews.com"
+   ],
+   "UKR": [
+    "localnews8.com",
+    "thenews.com.pk"
+   ],
+   "USA": [
+    "aol.co.uk",
+    "fox19.com",
+    "gothamist.com",
+    "nypost.com"
+   ],
+   "VNM": [
+    "dealstreetasia.com"
+   ],
+   "AFG": [
+    "dailypioneer.com",
+    "jpost.com"
+   ],
+   "CHN": [
+    "theepochtimes.com"
+   ],
+   "IND": [
+    "dailypioneer.com",
+    "mid-day.com"
+   ],
+   "CRI": [
+    "aol.co.uk"
+   ],
+   "IRN": [
+    "aol.co.uk",
+    "thenationalnews.com"
+   ],
+   "PAK": [
+    "dailypioneer.com",
+    "jpost.com",
+    "webindia123.com"
+   ],
+   "SAU": [
+    "aol.co.uk"
+   ],
+   "ISR": [
+    "countercurrents.org",
+    "jpost.com"
+   ],
+   "JOR": [
+    "jpost.com"
+   ],
+   "PRK": [
+    "dailypioneer.com"
+   ],
+   "KOR": [
+    "dailypioneer.com"
+   ],
+   "RUS": [
+    "localnews8.com"
+   ]
+  },
+  "20261209131500": {
+   "BGD": [
+    "dhakatimes24.com",
+    "theindianawaaz.com"
+   ],
+   "ZAF": [
+    "sundayworld.co.za"
+   ],
+   "GBR": [
+    "dailymail.com",
+    "granadahoy.com",
+    "israelnationalnews.com",
+    "newarkadvertiser.co.uk",
+    "ozap.com",
+    "topontiki.gr"
+   ],
+   "DEU": [
+    "travelmarketreport.com"
+   ],
+   "USA": [
+    "14ymedio.com",
+    "americanbazaaronline.com",
+    "americanthinker.com",
+    "aol.com",
+    "biopharmadive.com",
+    "kultura.hu",
+    "local12.com",
+    "thejasnews.com",
+    "travelmarketreport.com",
+    "wkyt.com",
+    "wsmv.com"
+   ],
+   "AFG": [
+    "globalpost.com",
+    "tribune.com.pk"
+   ],
+   "IND": [
+    "gujaratsamachar.com",
+    "indiatimes.com",
+    "thehindu.com",
+    "theindianawaaz.com"
+   ],
+   "SWE": [
+    "biobiochile.cl",
+    "newarkadvertiser.co.uk",
+    "rionegro.com.ar"
+   ],
+   "PAK": [
+    "tribune.com.pk"
+   ],
+   "NGA": [
+    "globalpost.com"
+   ],
+   "CYN": [
+    "hurriyetdailynews.com"
+   ],
+   "QAT": [
+    "khaama.com"
+   ],
+   "SAU": [
+    "gazeta.pl",
+    "thehindu.com"
+   ],
+   "IRL": [
+    "highlandradio.com"
+   ],
+   "RUS": [
+    "aif.ru",
+    "dw.com",
+    "kathimerini.gr",
+    "runews24.ru",
+    "teraz.sk",
+    "topky.sk",
+    "tvzvezda.ru",
+    "whbl.com"
+   ],
+   "PRK": [
+    "whbl.com"
+   ],
+   "CHN": [
+    "alternet.org",
+    "chinamil.com.cn"
+   ],
+   "NLD": [
+    "10magazine.com"
+   ],
+   "HTI": [
+    "globalpost.com"
+   ],
+   "SLV": [
+    "globalpost.com"
+   ],
+   "BRA": [
+    "globo.com",
+    "ig.com.br",
+    "jornaldebrasilia.com.br"
+   ],
+   "CUB": [
+    "14ymedio.com",
+    "kultura.hu"
+   ],
+   "ESP": [
+    "abc.es",
+    "elpueblodeceuta.es",
+    "kultura.hu"
+   ],
+   "JPN": [
+    "webdunia.com"
+   ],
+   "TUR": [
+    "dw.com",
+    "idnes.cz",
+    "pz-news.de"
+   ],
+   "KOS": [
+    "blic.rs"
+   ],
+   "VEN": [
+    "biobiochile.cl"
+   ],
+   "CAN": [
+    "14ymedio.com",
+    "repubblica.it"
+   ],
+   "MEX": [
+    "eleconomista.com.mx"
+   ],
+   "ISR": [
+    "alghad.com",
+    "huffingtonpost.fr"
+   ],
+   "CHL": [
+    "ig.com.br"
+   ],
+   "UKR": [
+    "gazetaby.com",
+    "hna.de",
+    "kathimerini.gr",
+    "mail.ru"
+   ],
+   "EST": [
+    "mail.ru"
+   ],
+   "IRN": [
+    "kultura.hu",
+    "thejasnews.com"
+   ],
+   "ITA": [
+    "ansa.it"
+   ],
+   "CHE": [
+    "ansa.it"
+   ],
+   "BEL": [
+    "kultura.hu"
+   ],
+   "YEM": [
+    "gazeta.pl"
+   ],
+   "TUN": [
+    "gazeta.pl"
+   ],
+   "DZA": [
+    "ntv.com.tr"
+   ]
+  },
+  "20261209130000": {
+   "PAK": [
+    "al-monitor.com",
+    "dailythepatriot.com",
+    "dawn.com"
+   ],
+   "GBR": [
+    "express.co.uk",
+    "inverness-courier.co.uk",
+    "kenya-today.com",
+    "middleeasteye.net",
+    "mirror.co.uk"
+   ],
+   "IND": [
+    "adgully.com",
+    "prokerala.com",
+    "theshillongtimes.com"
+   ],
+   "VNM": [
+    "aol.com"
+   ],
+   "CHN": [
+    "al-monitor.com",
+    "virginislandsnewsonline.com"
+   ],
+   "THA": [
+    "aol.com"
+   ],
+   "NOR": [
+    "watfordobserver.co.uk"
+   ],
+   "USA": [
+    "aol.com",
+    "townhall.com"
+   ],
+   "PHL": [
+    "philstar.com"
+   ],
+   "SAU": [
+    "ainonline.com",
+    "dailythepatriot.com"
+   ],
+   "SOM": [
+    "kenya-today.com"
+   ],
+   "IRL": [
+    "irishmirror.ie"
+   ],
+   "EGY": [
+    "irishmirror.ie"
+   ],
+   "JPN": [
+    "virginislandsnewsonline.com"
+   ],
+   "AFG": [
+    "al-monitor.com",
+    "dailythepatriot.com"
+   ],
+   "KOR": [
+    "virginislandsnewsonline.com"
+   ],
+   "RUS": [
+    "aol.com",
+    "apa.az"
+   ],
+   "AZE": [
+    "apa.az"
+   ],
+   "YEM": [
+    "middleeasteye.net",
+    "newser.com"
+   ],
+   "UKR": [
+    "apa.az"
+   ]
+  },
+  "20261209124500": {
+   "USA": [
+    "eluniversal.com.mx",
+    "irishtimes.com",
+    "kimt.com",
+    "theadvocate.com",
+    "thegardenisland.com"
+   ],
+   "IRN": [
+    "kimt.com",
+    "lbc.co.uk"
+   ],
+   "ZAF": [
+    "timeslive.co.za"
+   ],
+   "UKR": [
+    "24tv.ua",
+    "focus-news.net",
+    "h.ua",
+    "newsbomb.gr",
+    "tradearabia.com"
+   ],
+   "RUS": [
+    "24tv.ua",
+    "jpost.com",
+    "ria.ru"
+   ],
+   "CAN": [
+    "owensoundsuntimes.com"
+   ],
+   "PAK": [
+    "dailyexcelsior.com",
+    "pradeshtoday.com"
+   ],
+   "GBR": [
+    "dailymail.com",
+    "lbc.co.uk"
+   ],
+   "ESP": [
+    "clarin.com",
+    "globo.com",
+    "larazon.es",
+    "meionews.com",
+    "panow.com"
+   ],
+   "BRA": [
+    "globo.com",
+    "meionews.com",
+    "panow.com"
+   ],
+   "IRL": [
+    "donegalnews.com"
+   ],
+   "POL": [
+    "lancashiretelegraph.co.uk"
+   ],
+   "NOR": [
+    "thelocal.no"
+   ],
+   "PRK": [
+    "koreatimes.co.kr"
+   ],
+   "JPN": [
+    "dailystar.co.uk"
+   ],
+   "SAU": [
+    "aljazeera.net",
+    "elwatannews.com",
+    "jpost.com"
+   ],
+   "VUT": [
+    "thegardenisland.com"
+   ],
+   "VNM": [
+    "vietnamnet.vn"
+   ],
+   "CHN": [
+    "etoday.co.kr",
+    "presse-citron.net"
+   ],
+   "SYR": [
+    "aljazeera.net"
+   ],
+   "TUR": [
+    "aydinses.com"
+   ],
+   "AFG": [
+    "pradeshtoday.com"
+   ],
+   "ITA": [
+    "zazoom.it"
+   ],
+   "ARG": [
+    "t13.cl"
+   ],
+   "CHL": [
+    "t13.cl"
+   ],
+   "DNK": [
+    "bt.dk"
+   ],
+   "JOR": [
+    "jo24.net"
+   ],
+   "HRV": [
+    "informer.rs",
+    "vecernji.hr"
+   ],
+   "LTU": [
+    "respublika.lt"
+   ],
+   "PER": [
+    "deperu.com"
+   ],
+   "YEM": [
+    "sana.sy"
+   ],
+   "DEU": [
+    "danas.rs",
+    "sky.it"
+   ],
+   "COL": [
+    "lafm.com.co"
+   ],
+   "ROU": [
+    "bursa.ro"
+   ],
+   "MEX": [
+    "eluniversal.com.mx"
+   ],
+   "SWE": [
+    "elplural.com",
+    "eluniversal.com.mx"
+   ],
+   "LBN": [
+    "haberler.com",
+    "le360.ma"
+   ],
+   "ISR": [
+    "inewsgr.com",
+    "larepubliquedespyrenees.fr"
+   ],
+   "SRB": [
+    "danas.rs"
+   ]
+  },
+  "20261209123000": {
+   "SYR": [
+    "houstonpublicmedia.org",
+    "wn.com"
+   ],
+   "USA": [
+    "citizen.co.za",
+    "fingerlakes1.com",
+    "focus.ua",
+    "fox17.com",
+    "franceinfo.fr",
+    "freshfruitportal.com",
+    "generation-nt.com",
+    "iexaminer.org",
+    "maravipost.com",
+    "monitorulexpres.ro",
+    "nbcnewyork.com",
+    "polygon.com",
+    "prnewswire.com",
+    "sentinelandenterprise.com",
+    "suntimes.com",
+    "theboneonline.com",
+    "wctrib.com",
+    "weau.com"
+   ],
+   "IND": [
+    "freepressjournal.in",
+    "indiatimes.com",
+    "jagranjosh.com",
+    "livehindustan.com",
+    "rediff.com",
+    "shasha.ps"
+   ],
+   "GBR": [
+    "aol.co.uk",
+    "attitude.co.uk",
+    "citizen.co.za",
+    "dailyrecord.co.uk",
+    "newsukraine.com.ua"
+   ],
+   "EGY": [
+    "myjoyonline.com",
+    "thejournal.ie"
+   ],
+   "MAR": [
+    "mirror.co.uk"
+   ],
+   "CHN": [
+    "aawsat.com",
+    "ibtimes.co.uk",
+    "indiatimes.com",
+    "nbcnews.com"
+   ],
+   "PER": [
+    "freshfruitportal.com"
+   ],
+   "THA": [
+    "abc.net.au"
+   ],
+   "BGD": [
+    "thedailystar.net"
+   ],
+   "JAM": [
+    "nbcnewyork.com"
+   ],
+   "PHL": [
+    "iexaminer.org"
+   ],
+   "ARE": [
+    "indiatimes.com"
+   ],
+   "IRL": [
+    "con-telegraph.ie",
+    "myjoyonline.com"
+   ],
+   "CHE": [
+    "wn.com"
+   ],
+   "UKR": [
+    "dagelijksestandaard.nl",
+    "focus.ua",
+    "glavcom.ua",
+    "iz.ru",
+    "mediafax.ro",
+    "profile.ru",
+    "rtn.ch",
+    "vz.ru",
+    "wn.com"
+   ],
+   "JOR": [
+    "jpost.com"
+   ],
+   "SGP": [
+    "ibtimes.co.uk"
+   ],
+   "PRK": [
+    "aawsat.com",
+    "ibtimes.co.uk",
+    "jawapos.com"
+   ],
+   "PAK": [
+    "nbcnews.com",
+    "punjabkesari.in",
+    "thedailystar.net"
+   ],
+   "AFG": [
+    "nbcnews.com",
+    "punjabkesari.in",
+    "shasha.ps"
+   ],
+   "JPN": [
+    "aawsat.com"
+   ],
+   "KOR": [
+    "ibtimes.co.uk"
+   ],
+   "YEM": [
+    "rediff.com"
+   ],
+   "SAU": [
+    "patrika.com",
+    "rediff.com"
+   ],
+   "RUS": [
+    "iz.ru",
+    "lenta.ru",
+    "ria.ru",
+    "vesti-ua.net",
+    "vesti.ru",
+    "vz.ru",
+    "wn.com"
+   ],
+   "IRN": [
+    "polygon.com",
+    "pottsmerc.com"
+   ],
+   "ZMB": [
+    "maravipost.com"
+   ],
+   "BRA": [
+    "jornalpequeno.com.br",
+    "urgente24.com"
+   ],
+   "LBN": [
+    "com.lb",
+    "notimerica.com",
+    "rtn.ch"
+   ],
+   "ITA": [
+    "ansa.it",
+    "civonline.it"
+   ],
+   "MUS": [
+    "franceinfo.fr"
+   ],
+   "ALB": [
+    "24-ore.com"
+   ],
+   "TUR": [
+    "corumhakimiyet.net"
+   ],
+   "ISR": [
+    "antaranews.com",
+    "lenta.ru",
+    "yeniasya.com.tr"
+   ],
+   "SRB": [
+    "telegraf.rs"
+   ],
+   "SWE": [
+    "imparcialoaxaca.mx"
+   ],
+   "AZE": [
+    "1news.az"
+   ],
+   "HRV": [
+    "index.hr"
+   ],
+   "IRQ": [
+    "haberturk.com"
+   ],
+   "GRC": [
+    "mediafax.ro"
+   ],
+   "FRA": [
+    "com.do"
+   ],
+   "NGA": [
+    "9tv.co.il"
+   ]
+  },
+  "20261209121500": {
+   "PAK": [
+    "gujaratsamachar.com",
+    "organiser.org"
+   ],
+   "AFG": [
+    "express.pk",
+    "organiser.org"
+   ],
+   "SYR": [
+    "20minutes.fr",
+    "franceinfo.fr",
+    "gatestoneinstitute.org"
+   ],
+   "USA": [
+    "agenciafe.com",
+    "dailymail.com",
+    "elconfidencial.com",
+    "freemalaysiatoday.com",
+    "gujaratsamachar.com",
+    "indiatimes.com",
+    "newstribune.com",
+    "newsweek.com",
+    "nova.ie",
+    "presstv.co.uk",
+    "wtvr.com",
+    "yahoo.com"
+   ],
+   "RUS": [
+    "24tv.ua",
+    "5-tv.ru",
+    "interfax.com.ua",
+    "liga.net",
+    "rbc.ru",
+    "ria.ru",
+    "sfin.ro",
+    "surgiu.com.br",
+    "uralpress.ru"
+   ],
+   "UKR": [
+    "24tv.ua",
+    "capital.gr",
+    "in.ua",
+    "interfax.com.ua",
+    "liga.net",
+    "mail.ru",
+    "ogo.ua",
+    "unian.net",
+    "ura-inform.com"
+   ],
+   "IND": [
+    "bhaskar.com",
+    "indiatimes.com",
+    "rozanaspokesman.com",
+    "sangbadpratidin.in",
+    "sanjevani.com"
+   ],
+   "NGA": [
+    "christiantoday.com"
+   ],
+   "BGD": [
+    "organiser.org"
+   ],
+   "GBR": [
+    "20minutos.es",
+    "computerra.ru",
+    "dailymail.com",
+    "day.az",
+    "newarkadvertiser.co.uk",
+    "theguardian.com"
+   ],
+   "IRL": [
+    "meathchronicle.ie"
+   ],
+   "IRN": [
+    "indiatimes.com",
+    "presstv.co.uk",
+    "theguardian.com"
+   ],
+   "VEN": [
+    "newsweek.com"
+   ],
+   "ISR": [
+    "metrotvnews.com",
+    "presstv.co.uk"
+   ],
+   "SOM": [
+    "bignewsnetwork.com"
+   ],
+   "ARG": [
+    "internationalviewpoint.org",
+    "rionegro.com.ar"
+   ],
+   "LBN": [
+    "alquds.com",
+    "in.gr",
+    "presstv.co.uk"
+   ],
+   "POL": [
+    "24tv.ua",
+    "newsweek.com",
+    "tsn.ua"
+   ],
+   "YEM": [
+    "clevelandjewishnews.com",
+    "elpais.com"
+   ],
+   "SAU": [
+    "clevelandjewishnews.com",
+    "tercerainformacion.es"
+   ],
+   "CHN": [
+    "24tv.ua",
+    "gujaratsamachar.com",
+    "heraldcorp.com",
+    "yahoo.com"
+   ],
+   "UZB": [
+    "timesca.com"
+   ],
+   "KAZ": [
+    "timesca.com"
+   ],
+   "VNM": [
+    "com.vn"
+   ],
+   "DNK": [
+    "mkd.mk"
+   ],
+   "BDI": [
+    "dw.com"
+   ],
+   "COL": [
+    "pulzo.com"
+   ],
+   "ROU": [
+    "antena3.ro"
+   ],
+   "BRA": [
+    "surgiu.com.br"
+   ],
+   "ESP": [
+    "20minutos.es",
+    "elconfidencial.com",
+    "elpais.com"
+   ],
+   "DEU": [
+    "lasexta.com",
+    "zazoom.it"
+   ],
+   "IRQ": [
+    "alquds.com"
+   ],
+   "PSE": [
+    "metrotvnews.com"
+   ],
+   "SRB": [
+    "vreme.com"
+   ],
+   "EGY": [
+    "vetogate.com"
+   ],
+   "JPN": [
+    "oslobodjenje.ba"
+   ],
+   "KOR": [
+    "oslobodjenje.ba"
+   ],
+   "FRA": [
+    "alquds.com",
+    "com.tn"
+   ],
+   "TUR": [
+    "day.az",
+    "mersinhaber.com"
+   ]
+  },
+  "20261209120000": {
+   "USA": [
+    "7days.ru",
+    "abc7.com",
+    "aviationweek.com",
+    "delfi.lv",
+    "foxnews.com",
+    "iheart.com",
+    "inewsgr.com",
+    "ky3.com",
+    "latimes.com",
+    "news.bg",
+    "nypost.com",
+    "prnewswire.com",
+    "publicradioeast.org",
+    "recoilweb.com",
+    "se933.com",
+    "staradvertiser.com"
+   ],
+   "GHA": [
+    "myjoyonline.com"
+   ],
+   "IND": [
+    "dailynayadiganta.com",
+    "indiatimes.com",
+    "livemint.com",
+    "thestar.com.my"
+   ],
+   "NGA": [
+    "premiumtimesng.com"
+   ],
+   "EGY": [
+    "wjle.com"
+   ],
+   "FRA": [
+    "connexionfrance.com"
+   ],
+   "ESP": [
+    "lasexta.com",
+    "memphisflyer.com"
+   ],
+   "LVA": [
+    "bgnes.com"
+   ],
+   "DEU": [
+    "bgnes.com"
+   ],
+   "EST": [
+    "kyivpost.com"
+   ],
+   "RUS": [
+    "aa.com.tr",
+    "bankingnews.gr",
+    "bgnes.com",
+    "kyivpost.com",
+    "londonlovesbusiness.com",
+    "news.bg",
+    "themoscowtimes.com",
+    "vesti.az"
+   ],
+   "UKR": [
+    "focus.de",
+    "korrespondent.net",
+    "kyivpost.com",
+    "mirror.co.uk",
+    "rg.ru",
+    "shephardmedia.com"
+   ],
+   "GBR": [
+    "londonlovesbusiness.com",
+    "metro.co.uk"
+   ],
+   "ISR": [
+    "aa.com.tr",
+    "dailynayadiganta.com",
+    "latimes.com",
+    "okezone.com",
+    "wafa.ps"
+   ],
+   "GRC": [
+    "bankingnews.gr"
+   ],
+   "IRL": [
+    "nypost.com"
+   ],
+   "IRN": [
+    "aa.com.tr",
+    "dailynayadiganta.com",
+    "inewsgr.com",
+    "ntvbd.com",
+    "tribune.com.pk"
+   ],
+   "PSE": [
+    "aa.com.tr"
+   ],
+   "JPN": [
+    "staradvertiser.com"
+   ],
+   "LBN": [
+    "aa.com.tr",
+    "bgnes.com",
+    "federalna.ba"
+   ],
+   "TWN": [
+    "focustaiwan.tw"
+   ],
+   "URY": [
+    "bankingnews.gr"
+   ],
+   "NZL": [
+    "bankingnews.gr"
+   ],
+   "SSD": [
+    "eyeradio.org"
+   ],
+   "AZE": [
+    "vesti.az"
+   ],
+   "RWA": [
+    "radiookapi.net"
+   ],
+   "BEL": [
+    "femmeactuelle.fr",
+    "promptmedia.ro"
+   ],
+   "BLR": [
+    "7days.ru"
+   ],
+   "KOR": [
+    "hani.co.kr"
+   ],
+   "BIH": [
+    "glassrpske.com"
+   ],
+   "FIN": [
+    "lapinkansa.fi"
+   ],
+   "YEM": [
+    "okezone.com"
+   ],
+   "POL": [
+    "com.uy",
+    "newsweek.pl"
+   ],
+   "MEX": [
+    "nortedigital.mx"
+   ],
+   "LTU": [
+    "newsweek.pl"
+   ],
+   "SWE": [
+    "abc.es"
+   ],
+   "TUR": [
+    "bursadabugun.com",
+    "bursahakimiyet.com.tr"
+   ],
+   "MKD": [
+    "plusinfo.mk"
+   ],
+   "PAK": [
+    "rts.rs"
+   ],
+   "PRK": [
+    "pressian.com",
+    "sigmalive.com"
+   ],
+   "SAU": [
+    "slaati.com"
+   ]
+  },
+  "20261209114500": {
+   "IRN": [
+    "aol.co.uk"
+   ],
+   "GBR": [
+    "aol.co.uk",
+    "independent.co.uk",
+    "nile.eg"
+   ],
+   "USA": [
+    "cbsnews.com",
+    "express.co.uk",
+    "jowhar.com",
+    "kmib.co.kr",
+    "liveinsurancenews.com",
+    "malatyaguncel.com",
+    "newsbusters.org",
+    "siouxlandnews.com",
+    "suasnews.com",
+    "vermontbiz.com",
+    "wksn.com",
+    "wvxu.org",
+    "zamanamerika.com"
+   ],
+   "ARM": [
+    "panorama.am"
+   ],
+   "AZE": [
+    "panorama.am"
+   ],
+   "JPN": [
+    "sana.sy"
+   ],
+   "IND": [
+    "pratahkal.com",
+    "rediff.com"
+   ],
+   "SYR": [
+    "sana.sy"
+   ],
+   "MYS": [
+    "straitstimes.com"
+   ],
+   "ZAF": [
+    "gov.za"
+   ],
+   "SAU": [
+    "euronews.com",
+    "haaretz.com",
+    "qatar-tribune.com",
+    "sana.sy"
+   ],
+   "QAT": [
+    "qatar-tribune.com"
+   ],
+   "POL": [
+    "express.co.uk",
+    "hispanidad.com"
+   ],
+   "THA": [
+    "rediff.com"
+   ],
+   "ISR": [
+    "srugim.co.il",
+    "stiripesurse.ro",
+    "theyeshivaworld.com"
+   ],
+   "PAK": [
+    "gov.za",
+    "pratahkal.com"
+   ],
+   "IDN": [
+    "thejakartapost.com"
+   ],
+   "COL": [
+    "zazoom.it"
+   ],
+   "UKR": [
+    "24tv.ua",
+    "dengi.ua",
+    "secoloditalia.it",
+    "vz.ru"
+   ],
+   "AUT": [
+    "vreme.com"
+   ],
+   "LBN": [
+    "franceantilles.fr"
+   ],
+   "SDN": [
+    "senego.com"
+   ],
+   "PSE": [
+    "srugim.co.il"
+   ],
+   "SEN": [
+    "xalimasn.com"
+   ],
+   "RUS": [
+    "15min.lt",
+    "24tv.ua",
+    "actualidad-rt.com",
+    "se.pl",
+    "vb.by",
+    "vedomosti.ru"
+   ],
+   "DEU": [
+    "sb.by"
+   ],
+   "KOR": [
+    "kmib.co.kr"
+   ],
+   "EGY": [
+    "euronews.com"
+   ],
+   "FRA": [
+    "secoloditalia.it"
+   ],
+   "ESP": [
+    "europapress.es"
+   ],
+   "BRA": [
+    "abril.com.br",
+    "jaenoticia.com.br",
+    "tribunadonorte.com.br"
+   ],
+   "AFG": [
+    "malatyaguncel.com"
+   ],
+   "MEX": [
+    "pulshr.pl"
+   ],
+   "BLR": [
+    "vb.by"
+   ],
+   "SRB": [
+    "danas.rs"
+   ],
+   "YEM": [
+    "jowhar.com"
+   ]
+  },
+  "20261209113000": {
+   "RUS": [
+    "24-ore.com",
+    "24tv.ua",
+    "aif.ru",
+    "diariosur.es",
+    "diena.lv",
+    "elconfidencial.com",
+    "fontanka.ru",
+    "gazeta.kg",
+    "glavred.info",
+    "interfax.ru",
+    "mail.ru",
+    "mediafax.ro",
+    "naslovi.net",
+    "novinky.cz",
+    "sofokleousin.gr"
+   ],
+   "TUR": [
+    "haberturk.com"
+   ],
+   "USA": [
+    "nyheder.dk"
+   ],
+   "KOR": [
+    "donga.com",
+    "newspim.com"
+   ],
+   "VEN": [
+    "lapatilla.com"
+   ],
+   "MEX": [
+    "abc.es"
+   ],
+   "SWE": [
+    "dlahandlu.pl",
+    "estrelladigital.es",
+    "lapatilla.com"
+   ],
+   "CHN": [
+    "tecnoandroid.it"
+   ],
+   "ROU": [
+    "ziarulprahova.ro"
+   ],
+   "POL": [
+    "wp.pl"
+   ],
+   "MDA": [
+    "zch.ro"
+   ],
+   "FRA": [
+    "periodicotribuna.com.ar",
+    "sorrisi.com"
+   ],
+   "JPN": [
+    "sorrisi.com"
+   ],
+   "PRT": [
+    "lapatilla.com"
+   ],
+   "GRC": [
+    "mediafax.ro"
+   ],
+   "UKR": [
+    "24-ore.com",
+    "24tv.ua",
+    "dw.com",
+    "glavred.info",
+    "mail.ru",
+    "mediafax.ro"
+   ],
+   "PAK": [
+    "jagran.com",
+    "vnewsbd.com"
+   ],
+   "GBR": [
+    "sofokleousin.gr"
+   ],
+   "ESP": [
+    "dw.com"
+   ],
+   "YEM": [
+    "dw.com"
+   ],
+   "IND": [
+    "indiatimes.com"
+   ]
+  },
+  "20261209111500": {
+   "BGD": [
+    "bdnews24.com"
+   ],
+   "LBN": [
+    "itongadol.com"
+   ],
+   "ISR": [
+    "europalibera.md",
+    "news.bg",
+    "nos.nl",
+    "politiken.dk"
+   ],
+   "RUS": [
+    "dagpravda.ru",
+    "iz.ru",
+    "kazanfirst.ru",
+    "politiken.dk",
+    "rg.ru",
+    "tanjug.rs"
+   ],
+   "ITA": [
+    "zazoom.it"
+   ],
+   "BRA": [
+    "bahianoticias.com.br",
+    "globo.com",
+    "r7.com"
+   ],
+   "CHN": [
+    "excelsior.com.mx"
+   ],
+   "ALB": [
+    "bolognatoday.it"
+   ],
+   "FRA": [
+    "nos.nl"
+   ],
+   "JPN": [
+    "jang.com.pk",
+    "larazon.es",
+    "noviny.sk"
+   ],
+   "CZE": [
+    "novinky.cz"
+   ],
+   "TUR": [
+    "bbc.com",
+    "diyarbakirsoz.com",
+    "mynet.com"
+   ],
+   "BEL": [
+    "blikopnieuws.nl"
+   ],
+   "GBR": [
+    "24smi.org",
+    "tanjug.rs"
+   ],
+   "UKR": [
+    "bbc.com",
+    "iz.ru"
+   ],
+   "MEX": [
+    "excelsior.com.mx"
+   ],
+   "GRC": [
+    "iefimerida.gr"
+   ],
+   "IND": [
+    "newsru.co.il"
+   ],
+   "ESP": [
+    "larazon.es"
+   ],
+   "KOR": [
+    "lindependant.fr"
+   ],
+   "PRK": [
+    "jang.com.pk"
+   ],
+   "POL": [
+    "noviny.sk"
+   ],
+   "SWE": [
+    "excelsior.com.mx"
+   ],
+   "PAK": [
+    "orf.at"
+   ],
+   "ETH": [
+    "aljazeera.net"
+   ],
+   "ROU": [
+    "antena3.ro"
+   ],
+   "GRD": [
+    "dagpravda.ru"
+   ],
+   "EGY": [
+    "euronews.com"
+   ],
+   "BOL": [
+    "surysur.net"
+   ],
+   "YEM": [
+    "aljazeera.net"
+   ],
+   "SAU": [
+    "aljazeera.net"
+   ]
+  },
+  "20261210043000": {
+   "HND": [
+    "news4sanantonio.com"
+   ],
+   "USA": [
+    "abc7chicago.com",
+    "boston.com",
+    "cbsnews.com",
+    "gator995.com",
+    "ibtimes.co.uk",
+    "latintimes.com",
+    "news4sanantonio.com",
+    "wset.com",
+    "wsws.org"
+   ],
+   "COL": [
+    "cbsnews.com"
+   ],
+   "DEU": [
+    "aerotechnews.com"
+   ],
+   "CHN": [
+    "latintimes.com"
+   ],
+   "CAN": [
+    "brandonsun.com",
+    "outlookindia.com"
+   ],
+   "ZAF": [
+    "citizen.co.za"
+   ],
+   "FJI": [
+    "com.fj"
+   ],
+   "GBR": [
+    "outlookindia.com"
+   ],
+   "ISR": [
+    "themedialine.org"
+   ],
+   "NGA": [
+    "wsws.org"
+   ],
+   "PAK": [
+    "citizen.co.za"
+   ]
+  },
+  "20261210041500": {
+   "USA": [
+    "abc13.com",
+    "ironmountaindailynews.com",
+    "newzimbabwe.com",
+    "nypost.com",
+    "riotimesonline.com",
+    "utv44.com",
+    "weny.com",
+    "wkuherald.com"
+   ],
+   "CHN": [
+    "mynewsla.com",
+    "nypost.com"
+   ],
+   "BDI": [
+    "diplomat.so"
+   ],
+   "SAU": [
+    "hindustantimes.com"
+   ],
+   "GIN": [
+    "diplomat.so"
+   ],
+   "ZAF": [
+    "newzimbabwe.com"
+   ],
+   "ISR": [
+    "diplomat.so",
+    "israelnationalnews.com"
+   ],
+   "BRA": [
+    "wn.com"
+   ],
+   "CAN": [
+    "caledoniacourier.com",
+    "pentictonherald.ca"
+   ],
+   "COL": [
+    "riotimesonline.com"
+   ],
+   "IND": [
+    "nyoooz.com",
+    "prokerala.com"
+   ],
+   "MEX": [
+    "riotimesonline.com"
+   ],
+   "NGA": [
+    "diplomat.so"
+   ],
+   "IRN": [
+    "israelnationalnews.com"
+   ],
+   "ARE": [
+    "nyoooz.com"
+   ],
+   "NER": [
+    "diplomat.so"
+   ],
+   "IDN": [
+    "thejakartapost.com"
+   ],
+   "UKR": [
+    "politico.eu"
+   ],
+   "DJI": [
+    "hindustantimes.com"
+   ],
+   "ZWE": [
+    "newzimbabwe.com"
+   ]
+  },
+  "20261210040000": {
+   "BGD": [
+    "thedailystar.net"
+   ],
+   "NGA": [
+    "allafrica.com"
+   ],
+   "USA": [
+    "alaskasnewssource.com",
+    "chicagotribune.com",
+    "dunyanews.tv",
+    "fox8live.com",
+    "inquisitr.com",
+    "kktv.com",
+    "ksl.com",
+    "ktvz.com",
+    "moneycontrol.com",
+    "newswithviews.com",
+    "summitdaily.com",
+    "wkyt.com"
+   ],
+   "IRN": [
+    "alaskasnewssource.com",
+    "moneycontrol.com",
+    "ynetnews.com"
+   ],
+   "MYS": [
+    "asiaone.com"
+   ],
+   "FRA": [
+    "247wallst.com"
+   ],
+   "COL": [
+    "ktvz.com"
+   ],
+   "PAK": [
+    "dunyanews.tv"
+   ],
+   "IND": [
+    "indiatimes.com"
+   ],
+   "AFG": [
+    "indiatimes.com"
+   ],
+   "LBN": [
+    "massispost.com"
+   ],
+   "NZL": [
+    "moneycontrol.com"
+   ],
+   "ISR": [
+    "asiaone.com",
+    "moneycontrol.com",
+    "ynetnews.com"
+   ],
+   "GBR": [
+    "ksl.com",
+    "moneycontrol.com"
+   ],
+   "CHN": [
+    "asiaone.com"
+   ],
+   "UKR": [
+    "massispost.com"
+   ],
+   "UGA": [
+    "newswithviews.com"
+   ],
+   "PRK": [
+    "freemalaysiatoday.com"
+   ]
+  },
+  "20261210034500": {
+   "MEX": [
+    "literalmagazine.com",
+    "signalscv.com"
+   ],
+   "USA": [
+    "cedarnews.net",
+    "eldiariodesonora.com.mx",
+    "fcnp.com",
+    "fox19.com",
+    "foxrochester.com",
+    "hanfordsentinel.com",
+    "iowastatedaily.com",
+    "kitv.com",
+    "livemint.com",
+    "nj1015.com",
+    "rawstory.com",
+    "signalscv.com",
+    "wral.com",
+    "wtva.com"
+   ],
+   "CAN": [
+    "bnnbloomberg.ca",
+    "gulte.com"
+   ],
+   "CHN": [
+    "abc7ny.com"
+   ],
+   "ISR": [
+    "thenationalnews.com"
+   ],
+   "MCO": [
+    "com.gh"
+   ],
+   "COL": [
+    "dailymaverick.co.za"
+   ],
+   "PER": [
+    "dominicanrepublicpost.com"
+   ],
+   "GBR": [
+    "livemint.com"
+   ],
+   "HTI": [
+    "lenouvelliste.com"
+   ],
+   "DEU": [
+    "n-tv.de"
+   ],
+   "ECU": [
+    "eldiariodesonora.com.mx"
+   ],
+   "BRA": [
+    "globo.com"
+   ],
+   "FRA": [
+    "globo.com"
+   ],
+   "ZAF": [
+    "globo.com"
+   ],
+   "KOR": [
+    "munhwa.com"
+   ],
+   "IND": [
+    "maharashtratimes.com",
+    "navabharat.com",
+    "prajasakti.com"
+   ],
+   "IRN": [
+    "interfax.ru",
+    "ynet.co.il"
+   ],
+   "IDN": [
+    "antaranews.com",
+    "liputan6.com"
+   ],
+   "TUR": [
+    "ynet.co.il"
+   ],
+   "ITA": [
+    "elintransigente.com"
+   ],
+   "UKR": [
+    "unn.ua"
+   ],
+   "RUS": [
+    "interfax.ru",
+    "ria.ru"
+   ],
+   "SWE": [
+    "piensachile.com"
+   ]
+  },
+  "20261210033000": {
+   "USA": [
+    "durangoherald.com",
+    "fox35orlando.com",
+    "independent.co.uk",
+    "kcci.com",
+    "koreatimes.com",
+    "militarytimes.com",
+    "the-independent.com",
+    "variety.com",
+    "wrdw.com"
+   ],
+   "AFG": [
+    "tribune.com.pk"
+   ],
+   "PAK": [
+    "tribune.com.pk"
+   ],
+   "THA": [
+    "juneesoutherncross.com.au"
+   ],
+   "GBR": [
+    "citizensvoice.com"
+   ],
+   "DEU": [
+    "independent.co.uk",
+    "politico.eu"
+   ],
+   "IRN": [
+    "fox35orlando.com"
+   ],
+   "NER": [
+    "thesun.ng"
+   ],
+   "MHL": [
+    "independent.co.uk"
+   ],
+   "NGA": [
+    "thesun.ng"
+   ],
+   "RUS": [
+    "independent.co.uk",
+    "iz.ru",
+    "mail.ru"
+   ],
+   "KOR": [
+    "independent.co.uk",
+    "kmib.co.kr"
+   ],
+   "CHN": [
+    "durangoherald.com"
+   ],
+   "PER": [
+    "14ymedio.com"
+   ],
+   "GTM": [
+    "14ymedio.com"
+   ],
+   "IDN": [
+    "harianjogja.com"
+   ],
+   "COL": [
+    "infobae.com",
+    "jornaldebrasilia.com.br",
+    "portafolio.co",
+    "rbc.ru",
+    "xinhuanet.com"
+   ],
+   "ITA": [
+    "wikipedia.org"
+   ],
+   "CAN": [
+    "zn.ua"
+   ],
+   "MEX": [
+    "sdpnoticias.com",
+    "tiempo.com.mx"
+   ],
+   "ECU": [
+    "lalibre.be"
+   ],
+   "SAU": [
+    "news.cn",
+    "thejasnews.com"
+   ],
+   "CUB": [
+    "14ymedio.com"
+   ],
+   "SWE": [
+    "infobae.com"
+   ]
+  },
+  "20261210031500": {
+   "USA": [
+    "abccolumbia.com",
+    "arkansasonline.com",
+    "cagesideseats.com",
+    "fox23maine.com",
+    "koco.com",
+    "local12.com",
+    "nhpr.org",
+    "niacouncil.org",
+    "ntn24.com",
+    "slugmag.com",
+    "telemundolasvegas.com",
+    "turnto10.com",
+    "usmagazine.com",
+    "wlfi.com",
+    "wrp.org.uk"
+   ],
+   "ZAF": [
+    "citizen.co.za"
+   ],
+   "LBN": [
+    "aa.com.tr",
+    "theshillongtimes.com"
+   ],
+   "ISR": [
+    "aa.com.tr"
+   ],
+   "CHN": [
+    "theguardian.com"
+   ],
+   "TWN": [
+    "theguardian.com"
+   ],
+   "COL": [
+    "aa.com.tr",
+    "globalmedia.mx",
+    "xinhuanet.com"
+   ],
+   "CAN": [
+    "aldergrovestar.com",
+    "theepochtimes.com"
+   ],
+   "IRN": [
+    "dailytimes.com.pk",
+    "niacouncil.org",
+    "yeniakit.com.tr"
+   ],
+   "HTI": [
+    "heraldbulletin.com"
+   ],
+   "IRQ": [
+    "iraqsun.com"
+   ],
+   "MEX": [
+    "wdio.com"
+   ],
+   "UKR": [
+    "theguardian.com"
+   ],
+   "YEM": [
+    "haberler.com",
+    "mangalorean.com"
+   ],
+   "ARG": [
+    "chilevision.cl"
+   ],
+   "JOR": [
+    "jornalopcao.com.br"
+   ],
+   "KOR": [
+    "heraldcorp.com"
+   ],
+   "SDN": [
+    "heraldcorp.com"
+   ],
+   "SLV": [
+    "ntn24.com"
+   ],
+   "SAU": [
+    "haberler.com"
+   ],
+   "ESP": [
+    "otempo.com.br"
+   ],
+   "ECU": [
+    "globalmedia.mx"
+   ],
+   "GBR": [
+    "mnb.mn"
+   ],
+   "RUS": [
+    "aif.ru"
+   ]
+  },
+  "20261210030000": {
+   "USA": [
+    "cecildaily.com",
+    "courant.com",
+    "deadline.com",
+    "fox32chicago.com",
+    "hani.co.kr",
+    "hawaiipublicradio.org",
+    "kctv5.com",
+    "khq.com",
+    "kmvt.com",
+    "koat.com",
+    "koreaherald.com",
+    "magnoliareporter.com",
+    "quadratin.com.mx",
+    "semana.com",
+    "taosnews.com",
+    "thedailycougar.com",
+    "wcvb.com"
+   ],
+   "PAK": [
+    "eurasiareview.com"
+   ],
+   "FJI": [
+    "fijivillage.com"
+   ],
+   "ZAF": [
+    "eurasiareview.com"
+   ],
+   "CAN": [
+    "citynews.ca"
+   ],
+   "CHN": [
+    "eurasiareview.com",
+    "hani.co.kr"
+   ],
+   "COL": [
+    "aljazeera.net",
+    "co.nz",
+    "diariolasamericas.com",
+    "hindustantimes.com",
+    "semana.com"
+   ],
+   "BGD": [
+    "organiser.org"
+   ],
+   "GBR": [
+    "eurasiareview.com",
+    "nypost.com"
+   ],
+   "ISR": [
+    "countercurrents.org",
+    "hispantv.com",
+    "spiegel.de"
+   ],
+   "MYS": [
+    "malaysiakini.com"
+   ],
+   "NLD": [
+    "oyetimes.com"
+   ],
+   "PRK": [
+    "koreaherald.com"
+   ],
+   "THA": [
+    "abc.net.au"
+   ],
+   "UKR": [
+    "peakoil.com"
+   ],
+   "JPN": [
+    "hani.co.kr"
+   ],
+   "GTM": [
+    "lahora.gt"
+   ],
+   "CUB": [
+    "elespectador.com"
+   ],
+   "TUR": [
+    "birgun.net"
+   ],
+   "FRA": [
+    "antaranews.com"
+   ],
+   "ROU": [
+    "unn.ua"
+   ],
+   "MEX": [
+    "sintesis.mx"
+   ],
+   "ITA": [
+    "cooperativa.cl"
+   ],
+   "KOR": [
+    "hani.co.kr"
+   ],
+   "IRQ": [
+    "rg.ru"
+   ],
+   "SGP": [
+    "wikitree.co.kr"
+   ],
+   "SAU": [
+    "birgun.net"
+   ],
+   "RUS": [
+    "rg.ru"
+   ]
+  },
+  "20261210024500": {
+   "SYR": [
+    "ijpr.org"
+   ],
+   "USA": [
+    "abc57.com",
+    "bethesdamagazine.com",
+    "etnews.com",
+    "fox17.com",
+    "gazette.com",
+    "kar-online.com",
+    "kpfa.org",
+    "wdam.com",
+    "wmur.com",
+    "worthynews.com",
+    "wsmv.com"
+   ],
+   "SDN": [
+    "globalissues.org"
+   ],
+   "SAU": [
+    "eurasiareview.com"
+   ],
+   "HTI": [
+    "goskagit.com"
+   ],
+   "PRI": [
+    "goskagit.com"
+   ],
+   "MEX": [
+    "elmanana.com.mx",
+    "elpais.com",
+    "gazette.com"
+   ],
+   "RUS": [
+    "eurasiareview.com",
+    "lenta.ru",
+    "mail.ru",
+    "radiosvoboda.org",
+    "ria.ru"
+   ],
+   "AFG": [
+    "globalissues.org"
+   ],
+   "GBR": [
+    "theguardian.com"
+   ],
+   "SWE": [
+    "biobiochile.cl"
+   ],
+   "BRA": [
+    "arede.info",
+    "com.bo"
+   ],
+   "IRN": [
+    "kar-online.com"
+   ],
+   "CHN": [
+    "antaranews.com"
+   ],
+   "IDN": [
+    "antaranews.com"
+   ],
+   "ARG": [
+    "elpais.com"
+   ],
+   "VNM": [
+    "busan.com",
+    "inews24.com"
+   ],
+   "DEU": [
+    "kar-online.com"
+   ],
+   "JPN": [
+    "edaily.co.kr"
+   ],
+   "UKR": [
+    "radiosvoboda.org"
+   ],
+   "SLV": [
+    "biobiochile.cl"
+   ],
+   "NGA": [
+    "tidende.dk"
+   ]
+  },
+  "20261210023000": {
+   "RUS": [
+    "aif.ru",
+    "mail.ru"
+   ],
+   "USA": [
+    "dnes.bg",
+    "viva.co.id"
+   ],
+   "VEN": [
+    "franceantilles.fr"
+   ],
+   "MEX": [
+    "elimparcial.com",
+    "excelsior.com.mx"
+   ],
+   "SWE": [
+    "lafm.com.co"
+   ],
+   "DEU": [
+    "haber7.com"
+   ],
+   "COL": [
+    "actualidad-rt.com"
+   ],
+   "ISR": [
+    "fj-p.com"
+   ],
+   "IND": [
+    "indiatimes.com"
+   ],
+   "PAK": [
+    "indiatimes.com"
+   ],
+   "YEM": [
+    "vetogate.com"
+   ],
+   "EGY": [
+    "dnews.gr",
+    "fj-p.com"
+   ],
+   "UKR": [
+    "mail.ru"
+   ]
+  },
+  "20261210021500": {
+   "IRN": [
+    "24-ore.com",
+    "okaz.com.sa"
+   ],
+   "GBR": [
+    "24-ore.com"
+   ],
+   "USA": [
+    "etoday.co.kr",
+    "fontanka.ru",
+    "runews24.ru"
+   ],
+   "CHN": [
+    "fnnews.com",
+    "xinhuanet.com"
+   ],
+   "ARG": [
+    "lapoliticaonline.com"
+   ],
+   "YEM": [
+    "okaz.com.sa"
+   ],
+   "FRA": [
+    "ideal.es"
+   ],
+   "ESP": [
+    "ideal.es"
+   ],
+   "UKR": [
+    "mail.ru",
+    "runews24.ru"
+   ],
+   "SWE": [
+    "elcorreodeburgos.com",
+    "mdzol.com"
+   ],
+   "HTI": [
+    "prensa-latina.cu"
+   ],
+   "RUS": [
+    "ria.ru"
+   ],
+   "PHL": [
+    "correiodopovo.com.br"
+   ],
+   "BRA": [
+    "uol.com.br"
+   ]
+  },
+  "20261210020000": {
+   "HTI": [
+    "com.do"
+   ],
+   "SYR": [
+    "com.do"
+   ],
+   "COL": [
+    "diariodelsur.com.co",
+    "korrespondent.net",
+    "noticiasdelacalle.com.ar",
+    "tribuna.com.mx"
+   ],
+   "RUS": [
+    "periodicocorreo.com.mx",
+    "skaikritis.gr",
+    "teleport2001.ru"
+   ],
+   "UKR": [
+    "alquds.com",
+    "glavred.info",
+    "teleport2001.ru"
+   ],
+   "QAT": [
+    "glavred.info"
+   ],
+   "GIN": [
+    "com.ni"
+   ],
+   "MEX": [
+    "hoytamaulipas.net"
+   ],
+   "PAN": [
+    "hoytamaulipas.net"
+   ],
+   "IRN": [
+    "alriyadh.com"
+   ],
+   "KOR": [
+    "heraldcorp.com"
+   ],
+   "ISR": [
+    "com.do"
+   ],
+   "SAU": [
+    "alriyadh.com"
+   ],
+   "FRA": [
+    "alquds.com"
+   ]
+  },
+  "20261210193000": {
+   "PHL": [
+    "sunstar.com.ph"
+   ],
+   "USA": [
+    "1045theteam.com",
+    "cedarnews.net",
+    "hellomagazine.com",
+    "hudsonvalleycountry.com",
+    "ibtimes.co.uk",
+    "nbcsandiego.com",
+    "pjmedia.com",
+    "qcostarica.com",
+    "thedailybeast.com",
+    "wdtv.com",
+    "weeklyworker.co.uk",
+    "wgxa.tv",
+    "wlwt.com",
+    "wndu.com",
+    "wpxi.com"
+   ],
+   "CAN": [
+    "cp24.com",
+    "insideindianabusiness.com",
+    "northernminer.com"
+   ],
+   "DEU": [
+    "northernminer.com",
+    "wftv.com"
+   ],
+   "SYR": [
+    "aa.com.tr"
+   ],
+   "TUR": [
+    "aa.com.tr"
+   ],
+   "TWN": [
+    "taipeitimes.com"
+   ],
+   "CRI": [
+    "qcostarica.com"
+   ],
+   "BGD": [
+    "ibtimes.co.in"
+   ],
+   "CHL": [
+    "dominicantoday.com"
+   ],
+   "CHN": [
+    "taipeitimes.com"
+   ],
+   "GBR": [
+    "bbc.co.uk",
+    "insideindianabusiness.com",
+    "weeklyworker.co.uk"
+   ],
+   "NGA": [
+    "leadership.ng",
+    "punchng.com"
+   ],
+   "CYN": [
+    "insidefutbol.com"
+   ],
+   "POL": [
+    "weeklyworker.co.uk"
+   ],
+   "HTI": [
+    "taipeitimes.com"
+   ],
+   "SLV": [
+    "taipeitimes.com"
+   ],
+   "ISR": [
+    "co.nz",
+    "israelnationalnews.com"
+   ],
+   "PSE": [
+    "unrwa.org"
+   ],
+   "NZL": [
+    "co.nz"
+   ],
+   "RUS": [
+    "aa.com.tr"
+   ],
+   "SWE": [
+    "95rockfm.com"
+   ],
+   "VEN": [
+    "nbcsandiego.com"
+   ]
+  },
+  "20261210191500": {
+   "USA": [
+    "1049therebel.com",
+    "abril.com.br",
+    "businessinsider.com",
+    "com.do",
+    "fox4news.com",
+    "foxnews.com",
+    "jamestown.org",
+    "lamag.com",
+    "newser.com",
+    "nypost.com",
+    "pagesix.com",
+    "shorouknews.com",
+    "theyeshivaworld.com",
+    "universityherald.com",
+    "washingtonian.com",
+    "wfsb.com"
+   ],
+   "BRA": [
+    "com.py",
+    "inmaricopa.com"
+   ],
+   "NGA": [
+    "premiumtimesng.com"
+   ],
+   "GBR": [
+    "co.nz",
+    "herefordtimes.com"
+   ],
+   "YEM": [
+    "aktuality.sk",
+    "herefordtimes.com"
+   ],
+   "RUS": [
+    "aktuality.sk",
+    "co.nz",
+    "com.do",
+    "defenseone.com",
+    "inosmi.ru",
+    "jamestown.org",
+    "mk.ru"
+   ],
+   "PRK": [
+    "americanthinker.com"
+   ],
+   "CHN": [
+    "canal26.com",
+    "foxnews.com"
+   ],
+   "VIR": [
+    "virginislandsnewsonline.com"
+   ],
+   "ITA": [
+    "1049therebel.com",
+    "ilgiunco.net"
+   ],
+   "NZL": [
+    "co.nz",
+    "com.fj"
+   ],
+   "UKR": [
+    "aktuality.sk",
+    "com.do",
+    "glavcom.ua",
+    "in.gr",
+    "inosmi.ru",
+    "jamestown.org",
+    "vesti.ru",
+    "vz.ru"
+   ],
+   "ISR": [
+    "arabnews.com",
+    "elwatannews.com"
+   ],
+   "FJI": [
+    "com.fj"
+   ],
+   "IND": [
+    "chennaionline.com",
+    "dailynayadiganta.com",
+    "ibtimes.co.in",
+    "panchjanya.com"
+   ],
+   "IRN": [
+    "koreatimes.com",
+    "themedialine.org",
+    "theyeshivaworld.com"
+   ],
+   "SYR": [
+    "arabnews.com"
+   ],
+   "JPN": [
+    "infotechlead.com",
+    "inosmi.ru"
+   ],
+   "PER": [
+    "com.do"
+   ],
+   "ESP": [
+    "lacerca.com",
+    "publico.es"
+   ],
+   "MEX": [
+    "com.do",
+    "sdpnoticias.com"
+   ],
+   "ARG": [
+    "vlnradio.cl"
+   ],
+   "EGY": [
+    "vetogate.com"
+   ],
+   "HRV": [
+    "novosti.rs"
+   ],
+   "BGD": [
+    "dailynayadiganta.com"
+   ],
+   "CHL": [
+    "galiciaconfidencial.com"
+   ],
+   "PRT": [
+    "galiciaconfidencial.com"
+   ],
+   "HTI": [
+    "actualidad-rt.com"
+   ],
+   "SWE": [
+    "sdpnoticias.com"
+   ],
+   "VEN": [
+    "talcualdigital.com"
+   ],
+   "LBN": [
+    "talcualdigital.com"
+   ],
+   "FRA": [
+    "zazoom.it"
+   ],
+   "SAU": [
+    "aktuality.sk",
+    "notiziegeopolitiche.net",
+    "topky.sk"
+   ]
+  },
+  "20261210190000": {
+   "BLZ": [
+    "greaterbelize.com"
+   ],
+   "USA": [
+    "aol.com",
+    "buffalorising.com",
+    "chronline.com",
+    "cnbc.com",
+    "hannibal.net",
+    "insight.co.kr",
+    "kdhnews.com",
+    "mysuncoast.com",
+    "news3lv.com",
+    "nvdaily.com",
+    "oann.com",
+    "theepochtimes.com",
+    "winnipegfreepress.com",
+    "wxyz.com"
+   ],
+   "SSD": [
+    "chronline.com"
+   ],
+   "CAN": [
+    "buffalorising.com",
+    "cbc.ca"
+   ],
+   "COL": [
+    "theepochtimes.com"
+   ],
+   "VEN": [
+    "theepochtimes.com"
+   ],
+   "GBR": [
+    "abnews.ru",
+    "belfastlive.co.uk",
+    "irishnews.com",
+    "wattsupwiththat.com"
+   ],
+   "GTM": [
+    "greaterbelize.com"
+   ],
+   "RUS": [
+    "eurointegration.com.ua",
+    "newsweek.com",
+    "sn.at",
+    "tsn.ua"
+   ],
+   "MKD": [
+    "fax.al"
+   ],
+   "GRC": [
+    "odnako.org"
+   ],
+   "SDN": [
+    "africanews.com"
+   ],
+   "IND": [
+    "calcuttanews.net",
+    "dainiktribuneonline.com",
+    "deccanchronicle.com",
+    "tarunmitra.in"
+   ],
+   "ISR": [
+    "middleeasteye.net",
+    "military.com"
+   ],
+   "EGY": [
+    "africanews.com"
+   ],
+   "NGA": [
+    "africanews.com"
+   ],
+   "IRN": [
+    "middleeasteye.net",
+    "patrisnews.com"
+   ],
+   "UKR": [
+    "polityka.pl",
+    "secoloditalia.it",
+    "tsn.ua",
+    "zazoom.it"
+   ],
+   "ITA": [
+    "greenreport.it"
+   ],
+   "BRA": [
+    "ultimahora.com"
+   ],
+   "FRA": [
+    "focus.ua",
+    "secoloditalia.it"
+   ],
+   "ESP": [
+    "eldiario.es"
+   ],
+   "ECU": [
+    "tiempodesanjuan.com"
+   ],
+   "MEX": [
+    "lopezdoriga.com"
+   ],
+   "CHN": [
+    "ilportico.it"
+   ],
+   "KOR": [
+    "insight.co.kr"
+   ],
+   "CHE": [
+    "tio.ch"
+   ],
+   "SAU": [
+    "dailyaaj.com.pk"
+   ]
+  },
+  "20261210184500": {
+   "GBR": [
+    "cedarnews.net",
+    "citynews.ca",
+    "dailystar.co.uk",
+    "justarsenal.com",
+    "penarthtimes.co.uk"
+   ],
+   "USA": [
+    "80grados.net",
+    "977thebay.com",
+    "actionnewsjax.com",
+    "breitbart.com",
+    "cnbc.com",
+    "dailymail.com",
+    "fox29.com",
+    "hastingsstargazette.com",
+    "kontrakty.ua",
+    "localnews8.com",
+    "newsbusters.org",
+    "pagosadailypost.com",
+    "thegrio.com",
+    "westcentralsbest.com",
+    "wibc.com",
+    "winnipegfreepress.com",
+    "zn.ua"
+   ],
+   "CAN": [
+    "winnipegfreepress.com"
+   ],
+   "FRA": [
+    "aljazeera.net",
+    "justarsenal.com"
+   ],
+   "RUS": [
+    "agoravox.fr",
+    "aljazeera.net",
+    "bdnews24.com",
+    "euronews.com",
+    "haqqin.az",
+    "inewsgr.com",
+    "localnews8.com",
+    "mk.ru",
+    "news.az",
+    "patch.com",
+    "stapravda.ru"
+   ],
+   "PHL": [
+    "net.ph"
+   ],
+   "JOR": [
+    "cbc.ca"
+   ],
+   "ISR": [
+    "arabnews.com",
+    "kipa.co.il",
+    "proceso.com.mx"
+   ],
+   "PSE": [
+    "arabnews.com"
+   ],
+   "UKR": [
+    "aljazeera.net",
+    "mail.ru",
+    "mk.ru",
+    "news.az",
+    "ostro.org",
+    "stapravda.ru"
+   ],
+   "CHN": [
+    "abc7news.com",
+    "novinky.cz"
+   ],
+   "CHL": [
+    "livehindustan.com"
+   ],
+   "IRN": [
+    "inewsgr.com",
+    "newpost.gr"
+   ],
+   "ITA": [
+    "latinatoday.it",
+    "livehindustan.com"
+   ],
+   "IND": [
+    "livehindustan.com"
+   ],
+   "DEU": [
+    "aljazeera.net",
+    "ukrinform.ua"
+   ],
+   "ESP": [
+    "ideal.es"
+   ],
+   "FIN": [
+    "seiska.fi"
+   ],
+   "ECU": [
+    "tvazteca.com"
+   ],
+   "POL": [
+    "zn.ua"
+   ],
+   "SRB": [
+    "avaz.ba"
+   ],
+   "ROU": [
+    "zn.ua"
+   ],
+   "MRT": [
+    "aqlame.com"
+   ],
+   "MLI": [
+    "aqlame.com"
+   ],
+   "PRT": [
+    "aqlame.com"
+   ],
+   "TUR": [
+    "aa.com.tr"
+   ]
+  },
+  "20261210183000": {
+   "CAN": [
+    "brandonsun.com",
+    "kelownacapnews.com",
+    "nationalpost.com"
+   ],
+   "IND": [
+    "cinaradio.com",
+    "sangbadpratidin.in",
+    "webindia123.com"
+   ],
+   "MEX": [
+    "elgrafico.mx",
+    "intoleranciadiario.com",
+    "novedadesdetabasco.com.mx",
+    "riviera-maya-news.com",
+    "tribuna.com.mx",
+    "zocalo.com.mx"
+   ],
+   "USA": [
+    "abcnews.com",
+    "actionnews5.com",
+    "albeu.com",
+    "amsterdamnews.com",
+    "aol.com",
+    "b1047.com",
+    "collider.com",
+    "dailycaller.com",
+    "dailymail.com",
+    "gothamist.com",
+    "hollywoodreporter.com",
+    "nypost.com",
+    "rbc.ru",
+    "rollingstone.com",
+    "theguardian.com",
+    "theturtleislandnews.com",
+    "tribune242.com"
+   ],
+   "BGD": [
+    "banglamirrornews.com"
+   ],
+   "NGA": [
+    "punchng.com"
+   ],
+   "KOR": [
+    "morningstaronline.co.uk",
+    "townhall.com",
+    "voakorea.com"
+   ],
+   "GBR": [
+    "banglamirrornews.com",
+    "expert.ru"
+   ],
+   "CHN": [
+    "abcnews.com",
+    "ng.ru",
+    "shfanews.net",
+    "townhall.com"
+   ],
+   "PRK": [
+    "townhall.com"
+   ],
+   "IRL": [
+    "thejournal.ie"
+   ],
+   "IRN": [
+    "almontasaf.net",
+    "news.az"
+   ],
+   "BEL": [
+    "news.az"
+   ],
+   "SOM": [
+    "garoweonline.com",
+    "tgrthaber.com"
+   ],
+   "ITA": [
+    "dreadcentral.com",
+    "ilgiornale.it"
+   ],
+   "RUS": [
+    "blic.rs",
+    "in.ua",
+    "iz.ru",
+    "rg.ru",
+    "shfanews.net",
+    "weeklyblitz.net"
+   ],
+   "UKR": [
+    "europapress.es",
+    "in.ua",
+    "net.ua",
+    "regionews.ua",
+    "shfanews.net",
+    "weeklyblitz.net",
+    "zazoom.it"
+   ],
+   "DEU": [
+    "weeklyblitz.net"
+   ],
+   "LBN": [
+    "weeklyblitz.net"
+   ],
+   "ZAF": [
+    "mg.co.za"
+   ],
+   "FRA": [
+    "nile.eg"
+   ],
+   "ARG": [
+    "ambito.com",
+    "biobiochile.cl",
+    "laprensa.com.ar"
+   ],
+   "BLR": [
+    "sapo.pt",
+    "sb.by"
+   ],
+   "ESP": [
+    "ara.cat",
+    "europapress.es",
+    "libertaddigital.com",
+    "senenews.com"
+   ],
+   "SWE": [
+    "larepublica.pe",
+    "novedadesdetabasco.com.mx",
+    "quadratin.com.mx"
+   ],
+   "HRV": [
+    "telegram.hr"
+   ],
+   "PER": [
+    "diariocorreo.pe"
+   ],
+   "TUR": [
+    "sabah.com.tr",
+    "vz.ru"
+   ],
+   "SAU": [
+    "vz.ru"
+   ]
+  },
+  "20261210181500": {
+   "USA": [
+    "fitsnews.com",
+    "hometownregister.com",
+    "hotair.com",
+    "kktv.com",
+    "knoxradio.com",
+    "ktiv.com",
+    "nbcwashington.com",
+    "newsroomamerica.com",
+    "nypost.com",
+    "redstate.com",
+    "rte.ie",
+    "wrdw.com"
+   ],
+   "ZAF": [
+    "businessday.co.za"
+   ],
+   "CHN": [
+    "chinatechnews.com",
+    "kktv.com",
+    "org.br"
+   ],
+   "PAK": [
+    "rtl.fr",
+    "surinametimes.com"
+   ],
+   "DZA": [
+    "nola.com"
+   ],
+   "ISR": [
+    "hotair.com",
+    "jpost.com",
+    "pnn.ps",
+    "unternehmen-heute.de"
+   ],
+   "NGA": [
+    "nigerianeye.com"
+   ],
+   "FRA": [
+    "futura-sciences.com",
+    "oxfordmail.co.uk"
+   ],
+   "AUT": [
+    "lethbridgeherald.com"
+   ],
+   "HND": [
+    "redstate.com"
+   ],
+   "CAN": [
+    "lethbridgeherald.com"
+   ],
+   "CHE": [
+    "bnnbloomberg.ca"
+   ],
+   "GBR": [
+    "ac.za",
+    "aif.ru",
+    "thenational.scot"
+   ],
+   "IND": [
+    "freepressjournal.in"
+   ],
+   "MLT": [
+    "timesofmalta.com"
+   ],
+   "PHL": [
+    "rappler.com"
+   ],
+   "NOR": [
+    "netscape.com"
+   ],
+   "ARG": [
+    "riotimesonline.com"
+   ],
+   "TWN": [
+    "riotimesonline.com"
+   ],
+   "PER": [
+    "georgetowner.com"
+   ],
+   "HTI": [
+    "infobae.com"
+   ],
+   "COL": [
+    "elheraldo.co",
+    "lasillavacia.com"
+   ],
+   "TUR": [
+    "sabah.com.tr"
+   ],
+   "BRA": [
+    "uol.com.br"
+   ],
+   "SWE": [
+    "abc.es"
+   ],
+   "LBY": [
+    "huffingtonpost.it"
+   ],
+   "EGY": [
+    "shorouknews.com"
+   ],
+   "MEX": [
+    "actualidad-rt.com"
+   ],
+   "BGD": [
+    "mzamin.com"
+   ],
+   "IRN": [
+    "anspress.com",
+    "magyarhirlap.hu",
+    "unn.ua"
+   ],
+   "LBN": [
+    "fakti.bg"
+   ],
+   "MAR": [
+    "shorouknews.com"
+   ],
+   "PSE": [
+    "unternehmen-heute.de"
+   ],
+   "HUN": [
+    "zazoom.it"
+   ],
+   "SUR": [
+    "waterkant.net"
+   ],
+   "MDA": [
+    "zch.ro"
+   ],
+   "UKR": [
+    "aif.ru",
+    "anlatilaninotesi.com.tr",
+    "observador.pt",
+    "shorouknews.com"
+   ],
+   "ITA": [
+    "italpress.com"
+   ],
+   "RUS": [
+    "aif.ru",
+    "alo.rs",
+    "fakti.bg",
+    "iz.ru",
+    "observador.pt"
+   ],
+   "AND": [
+    "expansion.com"
+   ],
+   "DEU": [
+    "iz.ru"
+   ],
+   "SOM": [
+    "sabah.com.tr"
+   ]
+  },
+  "20261210180000": {
+   "USA": [
+    "aol.com",
+    "com.do",
+    "elintransigente.com",
+    "elpais.com",
+    "houstonpublicmedia.org",
+    "insurancejournal.com",
+    "irishcentral.com",
+    "lancasterfarming.com",
+    "latintimes.com",
+    "ledauphine.com",
+    "nebraska.tv",
+    "skai.gr",
+    "stardem.com",
+    "thecitypaperbogota.com",
+    "themainewire.com",
+    "wdbo.com",
+    "wibw.com",
+    "wlox.com",
+    "wyff4.com",
+    "ynetnews.com"
+   ],
+   "BEL": [
+    "latintimes.com"
+   ],
+   "IRL": [
+    "irishcentral.com"
+   ],
+   "NGA": [
+    "gavi.org",
+    "latintimes.com"
+   ],
+   "ZAF": [
+    "aurn.com",
+    "theconversation.com"
+   ],
+   "AUT": [
+    "wral.com"
+   ],
+   "IRN": [
+    "aaj.tv",
+    "aol.com",
+    "ynetnews.com"
+   ],
+   "IND": [
+    "business-standard.com",
+    "globo.com",
+    "newindianexpress.com",
+    "ntvbd.com"
+   ],
+   "ISR": [
+    "arabnews.com",
+    "ynetnews.com"
+   ],
+   "ECU": [
+    "com.pe",
+    "latintimes.com"
+   ],
+   "FRA": [
+    "albeu.com",
+    "wral.com"
+   ],
+   "IDN": [
+    "manilatimes.net"
+   ],
+   "GBR": [
+    "akhbarelyoum.dz",
+    "cedarnews.net",
+    "globo.com",
+    "niann.ru",
+    "peeblesshirenews.com"
+   ],
+   "PRI": [
+    "haitian-truth.org"
+   ],
+   "TWN": [
+    "peeblesshirenews.com"
+   ],
+   "YEM": [
+    "akhbarelyoum.dz",
+    "arabnews.com"
+   ],
+   "NOR": [
+    "business-standard.com"
+   ],
+   "KOR": [
+    "omanobserver.om"
+   ],
+   "PHL": [
+    "manilatimes.net"
+   ],
+   "SLV": [
+    "latintimes.com"
+   ],
+   "KEN": [
+    "latintimes.com"
+   ],
+   "UKR": [
+    "bursahakimiyet.com.tr",
+    "ceskenoviny.cz",
+    "latintimes.com"
+   ],
+   "CHN": [
+    "wlos.com"
+   ],
+   "DEU": [
+    "xataka.com"
+   ],
+   "BGD": [
+    "ntvbd.com"
+   ],
+   "ALB": [
+    "lastampa.it"
+   ],
+   "ITA": [
+    "ilpost.it"
+   ],
+   "ESP": [
+    "lavozdelanzarote.com"
+   ],
+   "RUS": [
+    "coulisses-tv.fr",
+    "glavred.info",
+    "komiinform.ru",
+    "livejournal.com",
+    "mail.ru",
+    "noticiaslatam.lat"
+   ],
+   "BRA": [
+    "dol.com.br",
+    "tribunadonorte.com.br"
+   ],
+   "IRQ": [
+    "aaj.tv"
+   ],
+   "ARG": [
+    "lanacion.com.ar"
+   ],
+   "KAZ": [
+    "centralasia.media"
+   ],
+   "COL": [
+    "hoydiariodelmagdalena.com.co"
+   ],
+   "SAU": [
+    "akhbarelyoum.dz"
+   ],
+   "JOR": [
+    "akhbarelyoum.dz"
+   ],
+   "QAT": [
+    "akhbarelyoum.dz"
+   ]
+  },
+  "20261210174500": {
+   "FRA": [
+    "rutlandherald.com"
+   ],
+   "USA": [
+    "abcnews.com",
+    "aol.com",
+    "fox5dc.com",
+    "glassrpske.com",
+    "ladepeche.fr",
+    "livemint.com",
+    "mult-kor.hu",
+    "progressive-charlestown.com",
+    "pulzo.com",
+    "sanangelolive.com",
+    "sandiegouniontribune.com",
+    "theadvocate.com",
+    "thenationalnews.com",
+    "turnto10.com",
+    "wjla.com",
+    "zerohedge.com"
+   ],
+   "SAU": [
+    "al-monitor.com",
+    "dagospia.com"
+   ],
+   "SYR": [
+    "al-monitor.com",
+    "aljazeera.net"
+   ],
+   "CAN": [
+    "mirrorspectator.com"
+   ],
+   "ARM": [
+    "mirrorspectator.com"
+   ],
+   "BRN": [
+    "thestar.com.my"
+   ],
+   "LAO": [
+    "thestar.com.my"
+   ],
+   "GBR": [
+    "birminghammail.co.uk",
+    "dailymail.com",
+    "lifehacker.com",
+    "thenationalnews.com"
+   ],
+   "PAK": [
+    "birminghammail.co.uk",
+    "countercurrents.org",
+    "samaa.tv"
+   ],
+   "BEL": [
+    "thenationalnews.com"
+   ],
+   "DEU": [
+    "meteoweb.eu",
+    "thenationalnews.com"
+   ],
+   "SWE": [
+    "quadratin.com.mx",
+    "thenationalnews.com"
+   ],
+   "IRL": [
+    "kcra.com"
+   ],
+   "GIN": [
+    "countercurrents.org"
+   ],
+   "GHA": [
+    "countercurrents.org"
+   ],
+   "IRN": [
+    "livemint.com",
+    "moneycontrol.com",
+    "thenationalnews.com"
+   ],
+   "ISR": [
+    "countercurrents.org",
+    "newsbomb.gr",
+    "samaa.tv"
+   ],
+   "PSE": [
+    "al-monitor.com"
+   ],
+   "ITA": [
+    "coosavalleynews.com",
+    "eluniverso.com",
+    "lospiffero.com",
+    "meteoweb.eu"
+   ],
+   "GRC": [
+    "foxnews.com",
+    "in.gr"
+   ],
+   "ROU": [
+    "edp24.co.uk"
+   ],
+   "TUN": [
+    "kenya-today.com"
+   ],
+   "NGA": [
+    "niedziela.pl"
+   ],
+   "YEM": [
+    "vetogate.com"
+   ],
+   "POL": [
+    "in.gr"
+   ],
+   "COL": [
+    "pulzo.com"
+   ],
+   "IND": [
+    "patrika.com"
+   ],
+   "RUS": [
+    "161.ru",
+    "govoritmoskva.ru",
+    "mail.ru"
+   ],
+   "VEN": [
+    "lapatria.com"
+   ],
+   "ECU": [
+    "radiosantafe.com"
+   ],
+   "BRA": [
+    "lance.com.br"
+   ],
+   "AZE": [
+    "aravot.am"
+   ],
+   "MEX": [
+    "contextotucuman.com",
+    "lineadirectaportal.com"
+   ],
+   "HND": [
+    "latarde.com.mx"
+   ],
+   "ERI": [
+    "westerwoldeactueel.nl"
+   ],
+   "VCT": [
+    "com.do"
+   ],
+   "SVK": [
+    "mult-kor.hu"
+   ],
+   "CHN": [
+    "espreso.tv"
+   ],
+   "ZAF": [
+    "20minutos.es"
+   ],
+   "SEN": [
+    "pressafrik.com"
+   ],
+   "ARG": [
+    "perfil.com"
+   ]
+  },
+  "20261210173000": {
+   "ITA": [
+    "comingsoon.it",
+    "zazoom.it"
+   ],
+   "LVA": [
+    "perfil.com"
+   ],
+   "ALB": [
+    "zazoom.it"
+   ],
+   "BRA": [
+    "portalodia.com"
+   ],
+   "FIN": [
+    "dw.com"
+   ],
+   "COL": [
+    "larazon.es"
+   ],
+   "IND": [
+    "aajsamaaj.com",
+    "punjabkesari.in"
+   ],
+   "HRV": [
+    "kurir.rs"
+   ],
+   "SWE": [
+    "ceskenoviny.cz"
+   ],
+   "RUS": [
+    "agenceafrique.com",
+    "fakti.bg",
+    "fontanka.ru",
+    "gordonua.com",
+    "zerkalo.az"
+   ],
+   "IRN": [
+    "globes.co.il"
+   ],
+   "BEL": [
+    "agenceafrique.com"
+   ],
+   "UKR": [
+    "fontanka.ru",
+    "gordonua.com",
+    "rbc.ua",
+    "uainfo.org"
+   ],
+   "NER": [
+    "agenceafrique.com"
+   ],
+   "ARG": [
+    "infoban.com.ar"
+   ],
+   "DEU": [
+    "mail.ru"
+   ],
+   "SRB": [
+    "studiob.rs"
+   ],
+   "LBN": [
+    "maariv.co.il"
+   ],
+   "CHN": [
+    "evrensel.net",
+    "inewsgr.com"
+   ],
+   "USA": [
+    "inewsgr.com"
+   ]
+  },
+  "20261211103000": {
+   "DEU": [
+    "ai-online.com",
+    "alhurra.com"
+   ],
+   "USA": [
+    "anewsa.com",
+    "aol.com",
+    "chattooga1180.com",
+    "israelinfo.co.il",
+    "newstribune.com",
+    "nypost.com",
+    "prensa-latina.cu",
+    "presstv.co.uk"
+   ],
+   "ZAF": [
+    "it-online.co.za"
+   ],
+   "LCA": [
+    "jamaica-gleaner.com"
+   ],
+   "CHN": [
+    "flightglobal.com",
+    "ilgiornale.it"
+   ],
+   "GBR": [
+    "belfastlive.co.uk",
+    "larazon.es",
+    "mzamin.com",
+    "vesti.bg"
+   ],
+   "NGA": [
+    "nationalaccordnewspaper.com"
+   ],
+   "FRA": [
+    "alhurra.com",
+    "elitetraveler.com",
+    "respekt.cz"
+   ],
+   "HKG": [
+    "elitetraveler.com"
+   ],
+   "IRL": [
+    "belfastlive.co.uk"
+   ],
+   "KWT": [
+    "presstv.co.uk"
+   ],
+   "IRN": [
+    "alhurra.com",
+    "mkd.mk"
+   ],
+   "JPN": [
+    "teraz.sk"
+   ],
+   "UKR": [
+    "24tv.ua",
+    "charter97.org",
+    "dw.com",
+    "eurointegration.com.ua",
+    "haberler.com",
+    "naslovi.net",
+    "obozrevatel.com",
+    "tsn.ua",
+    "volynnews.com",
+    "zn.ua"
+   ],
+   "RUS": [
+    "24-ore.com",
+    "24tv.ua",
+    "business24.ro",
+    "charter97.org",
+    "korrespondent.net",
+    "lanacion.com.ar",
+    "naslovi.net",
+    "obozrevatel.com",
+    "tovima.gr",
+    "vesti.ru"
+   ],
+   "TUR": [
+    "haberturk.com"
+   ],
+   "SWE": [
+    "expansion.com"
+   ],
+   "IND": [
+    "akilanews.com"
+   ],
+   "KOR": [
+    "zdnet.co.kr"
+   ],
+   "DNK": [
+    "politiken.dk"
+   ],
+   "PAK": [
+    "jang.com.pk"
+   ],
+   "MOZ": [
+    "co.mz"
+   ],
+   "PAN": [
+    "crhoy.com"
+   ],
+   "ISR": [
+    "jo24.net",
+    "mzamin.com",
+    "vnewsbd.com"
+   ],
+   "BEL": [
+    "alhurra.com"
+   ],
+   "MDV": [
+    "mzamin.com"
+   ],
+   "CHE": [
+    "azh.kz"
+   ],
+   "CUB": [
+    "prensa-latina.cu"
+   ],
+   "ECU": [
+    "vesti.bg"
+   ],
+   "ALB": [
+    "report-tv.al"
+   ],
+   "CMR": [
+    "se.pl"
+   ],
+   "BRA": [
+    "correiobraziliense.com.br"
+   ],
+   "POL": [
+    "eurointegration.com.ua",
+    "se.pl"
+   ]
+  },
+  "20261211101500": {
+   "ZAF": [
+    "gov.za",
+    "org.za"
+   ],
+   "USA": [
+    "gilmermirror.com",
+    "independent.co.uk",
+    "texarkanagazette.com",
+    "warontherocks.com"
+   ],
+   "ISR": [
+    "aljazeera.com",
+    "iranherald.com",
+    "israelnationalnews.com",
+    "moneycontrol.com"
+   ],
+   "GBR": [
+    "aljazeera.com"
+   ],
+   "FRA": [
+    "933thedrive.com",
+    "bfmtv.com"
+   ],
+   "NGA": [
+    "punchng.com"
+   ],
+   "CMR": [
+    "africaintelligence.com",
+    "camer.be"
+   ],
+   "HTI": [
+    "aljazeera.com"
+   ],
+   "ETH": [
+    "gov.za"
+   ],
+   "DEU": [
+    "inosmi.ru",
+    "kashmirlife.net"
+   ],
+   "IRN": [
+    "chennaionline.com",
+    "euronews.com",
+    "telegraf.rs"
+   ],
+   "PSE": [
+    "aljazeera.com",
+    "alquds.com",
+    "protv.md"
+   ],
+   "LBR": [
+    "liberianobserver.com"
+   ],
+   "NIC": [
+    "latinpost.com"
+   ],
+   "ARG": [
+    "firstthings.com",
+    "perfil.com"
+   ],
+   "PER": [
+    "firstthings.com"
+   ],
+   "RUS": [
+    "24tv.ua",
+    "aljazeera.com",
+    "inosmi.ru",
+    "interfax.ru",
+    "kontrakty.ua",
+    "life.ru",
+    "pnp.ru",
+    "vm.ru"
+   ],
+   "SWE": [
+    "mymovies.it"
+   ],
+   "UKR": [
+    "24tv.ua",
+    "inosmi.ru",
+    "interfax.ru",
+    "kontrakty.ua",
+    "life.ru",
+    "vm.ru"
+   ],
+   "ITA": [
+    "inosmi.ru"
+   ],
+   "DNK": [
+    "mymovies.it",
+    "turkiyegazetesi.com.tr"
+   ],
+   "IND": [
+    "tarunbharat.com"
+   ],
+   "IDN": [
+    "jpnn.com",
+    "koran-jakarta.com"
+   ],
+   "CHN": [
+    "24tv.ua",
+    "europapress.es"
+   ],
+   "PRT": [
+    "europapress.es"
+   ],
+   "MEX": [
+    "minuto30.com"
+   ],
+   "KGZ": [
+    "knews.kg"
+   ],
+   "EGY": [
+    "elwatannews.com"
+   ],
+   "ESP": [
+    "publico.es"
+   ],
+   "LBN": [
+    "presseportal.de"
+   ]
+  },
+  "20261211100000": {
+   "SDN": [
+    "winknews.com"
+   ],
+   "CHN": [
+    "moneycontrol.com",
+    "people.cn",
+    "thestar.com.my"
+   ],
+   "GBR": [
+    "dailymail.com",
+    "runcornandwidnesworld.co.uk",
+    "shetlandtimes.co.uk"
+   ],
+   "CAN": [
+    "cbc.ca",
+    "dailytimes.com.pk"
+   ],
+   "AGO": [
+    "wtvbam.com"
+   ],
+   "USA": [
+    "adalet.az",
+    "fox23.com",
+    "freepressjournal.in",
+    "index.hr",
+    "portlandmercury.com",
+    "siasat.com",
+    "spnfa.ir",
+    "thestar.com.my",
+    "wfmz.com",
+    "wtvbam.com"
+   ],
+   "IND": [
+    "siasat.com"
+   ],
+   "TUR": [
+    "hurriyetdailynews.com",
+    "memleket.com.tr"
+   ],
+   "SYR": [
+    "wn.com"
+   ],
+   "PAK": [
+    "prokerala.com"
+   ],
+   "RUS": [
+    "aif.ru",
+    "kavkaz-uzel.ru",
+    "net.br",
+    "themoscowtimes.com",
+    "tidende.dk",
+    "zazoom.it"
+   ],
+   "FIN": [
+    "mail.ru",
+    "themoscowtimes.com"
+   ],
+   "ISR": [
+    "kikar.co.il",
+    "mail.ru",
+    "memleket.com.tr",
+    "nile.eg",
+    "org.il",
+    "rtvslo.si",
+    "wn.com"
+   ],
+   "ITA": [
+    "reggio2000.it",
+    "zazoom.it"
+   ],
+   "ALB": [
+    "zazoom.it"
+   ],
+   "UKR": [
+    "blackseanews.net",
+    "kavkaz-uzel.ru",
+    "zazoom.it"
+   ],
+   "ARG": [
+    "bariloche2000.com",
+    "ellitoral.com"
+   ],
+   "EST": [
+    "lounaeestlane.ee"
+   ],
+   "DEU": [
+    "24tv.ua",
+    "zazoom.it"
+   ],
+   "BOL": [
+    "lostiempos.com"
+   ],
+   "COL": [
+    "pulzo.com"
+   ],
+   "DZA": [
+    "tsa-algerie.com"
+   ],
+   "LTU": [
+    "15min.lt"
+   ],
+   "ESP": [
+    "15min.lt"
+   ],
+   "PRT": [
+    "noticiasdecoimbra.pt"
+   ],
+   "PRK": [
+    "hani.co.kr"
+   ],
+   "FRA": [
+    "24-ore.com"
+   ],
+   "MEX": [
+    "laverdad.com.mx"
+   ],
+   "IRN": [
+    "kavkaz-uzel.ru",
+    "spnfa.ir"
+   ],
+   "LBN": [
+    "tayyar.org"
+   ],
+   "JPN": [
+    "arthosuchak.com"
+   ],
+   "MDV": [
+    "ont.by"
+   ],
+   "POL": [
+    "forbes.pl"
+   ],
+   "SWE": [
+    "unoentrerios.com.ar"
+   ],
+   "ROU": [
+    "ziare.com"
+   ],
+   "SAU": [
+    "nieuws.nl"
+   ]
+  },
+  "20261211094500": {
+   "IND": [
+    "deshbandhu.co.in",
+    "glamsham.com",
+    "openthemagazine.com",
+    "sirajlive.com"
+   ],
+   "FRA": [
+    "glamsham.com"
+   ],
+   "BLZ": [
+    "7newsbelize.com"
+   ],
+   "UKR": [
+    "eaworldview.com",
+    "glavred.info",
+    "iz.ru",
+    "ksml.fi",
+    "n-tv.de",
+    "tvzvezda.ru",
+    "zib.com.ua"
+   ],
+   "DOM": [
+    "cubaheadlines.com"
+   ],
+   "IRL": [
+    "aol.co.uk"
+   ],
+   "USA": [
+    "eluniversal.com.mx",
+    "infodefensa.com",
+    "irishmirror.ie",
+    "shorouknews.com",
+    "virginislandsdailynews.com"
+   ],
+   "RUS": [
+    "eaworldview.com",
+    "glavred.info",
+    "mk.ru",
+    "unn.ua"
+   ],
+   "KOS": [
+    "telegrafi.com"
+   ],
+   "ISR": [
+    "brasil247.com",
+    "milliyet.com.tr",
+    "raya.ps",
+    "telegrafi.com",
+    "unn.ua"
+   ],
+   "SAU": [
+    "middle-east-online.com",
+    "onet.pl"
+   ],
+   "BEL": [
+    "yam.md"
+   ],
+   "AFG": [
+    "rg.ru"
+   ],
+   "CHN": [
+    "internetua.com"
+   ],
+   "COL": [
+    "ilpost.it",
+    "xornalgalicia.com"
+   ],
+   "ITA": [
+    "24tv.ua",
+    "ildispaccio.it"
+   ],
+   "KOR": [
+    "infodefensa.com"
+   ],
+   "CYN": [
+    "philenews.com"
+   ],
+   "DNK": [
+    "infodefensa.com"
+   ],
+   "ESP": [
+    "vetogate.com"
+   ],
+   "GBR": [
+    "24tv.ua"
+   ],
+   "ARG": [
+    "mdzol.com"
+   ],
+   "GRC": [
+    "imerazante.gr"
+   ],
+   "CAN": [
+    "bursahakimiyet.com.tr"
+   ],
+   "NLD": [
+    "bursahakimiyet.com.tr"
+   ],
+   "IRN": [
+    "unn.ua"
+   ],
+   "MEX": [
+    "eluniversal.com.mx"
+   ],
+   "TUR": [
+    "bursahakimiyet.com.tr",
+    "haberport.com"
+   ],
+   "FIN": [
+    "focus.de"
+   ]
+  },
+  "20261211093000": {
+   "USA": [
+    "com.uy",
+    "fox13now.com",
+    "medicaldaily.com",
+    "nbclosangeles.com"
+   ],
+   "CAN": [
+    "calgarysun.com",
+    "winnipegfreepress.com"
+   ],
+   "IND": [
+    "keyt.com",
+    "moneycontrol.com",
+    "newslaundry.com",
+    "prahaar.in",
+    "winnipegfreepress.com"
+   ],
+   "GHA": [
+    "timeslive.co.za"
+   ],
+   "PHL": [
+    "philstar.com"
+   ],
+   "CHN": [
+    "fool.com",
+    "vz.ru"
+   ],
+   "NZL": [
+    "co.nz"
+   ],
+   "DOM": [
+    "medicaldaily.com"
+   ],
+   "IRN": [
+    "winnipegfreepress.com"
+   ],
+   "GBR": [
+    "herefordtimes.com",
+    "vedomosti.ru"
+   ],
+   "DEU": [
+    "herefordtimes.com"
+   ],
+   "ETH": [
+    "the-star.co.ke"
+   ],
+   "KEN": [
+    "the-star.co.ke"
+   ],
+   "RUS": [
+    "antena3.ro",
+    "co.nz",
+    "infobae.com",
+    "lenta.ru",
+    "portalsamorzadowy.pl"
+   ],
+   "MYS": [
+    "thestar.com.my",
+    "zazoom.it"
+   ],
+   "IRL": [
+    "southernstar.ie"
+   ],
+   "ISR": [
+    "alahalygate.com",
+    "blueprint.ng",
+    "mansethaber.com",
+    "razon.com.mx"
+   ],
+   "KOR": [
+    "bworldonline.com",
+    "edaily.co.kr"
+   ],
+   "VNM": [
+    "thestar.com.my"
+   ],
+   "KWT": [
+    "arabtimesonline.com"
+   ],
+   "ITA": [
+    "agoravox.it",
+    "ilrestodelcarlino.it",
+    "okezone.com",
+    "tecnoandroid.it",
+    "zazoom.it",
+    "zoomsud.it"
+   ],
+   "KOS": [
+    "gazetablic.com"
+   ],
+   "MUS": [
+    "zazoom.it"
+   ],
+   "FRA": [
+    "aljazeera.net",
+    "ilrestodelcarlino.it",
+    "infobae.com"
+   ],
+   "ROU": [
+    "antena3.ro"
+   ],
+   "MEX": [
+    "infobae.com",
+    "sinembargo.mx"
+   ],
+   "SVN": [
+    "siol.net"
+   ],
+   "SAU": [
+    "aljazeera.net",
+    "ammonnews.net"
+   ],
+   "UKR": [
+    "infobae.com",
+    "lenta.ru",
+    "vesti.ru",
+    "zazoom.it"
+   ],
+   "NOR": [
+    "oa.no"
+   ],
+   "POL": [
+    "portalsamorzadowy.pl"
+   ],
+   "JPN": [
+    "zazoom.it"
+   ],
+   "YEM": [
+    "zazoom.it"
+   ],
+   "TUR": [
+    "haberler.com"
+   ]
+  },
+  "20261211091500": {
+   "SDN": [
+    "com.gh"
+   ],
+   "CHN": [
+    "indiatimes.com"
+   ],
+   "USA": [
+    "ejecentral.com.mx",
+    "express.co.uk",
+    "fairfaxtimes.com",
+    "northescambia.com",
+    "whporadio.com"
+   ],
+   "GBR": [
+    "andhrajyothy.com",
+    "express.co.uk",
+    "irishnews.com"
+   ],
+   "IRL": [
+    "express.co.uk",
+    "irishnews.com"
+   ],
+   "IND": [
+    "deccanchronicle.com",
+    "moneycontrol.com"
+   ],
+   "ISR": [
+    "aljazeera.net",
+    "clevelandjewishnews.com",
+    "euobserver.com",
+    "haberler.com",
+    "irishnews.com",
+    "sindonews.com"
+   ],
+   "BGD": [
+    "thedailystar.net"
+   ],
+   "GHA": [
+    "com.gh"
+   ],
+   "GRC": [
+    "uiargonaut.com"
+   ],
+   "FRA": [
+    "connexionfrance.com"
+   ],
+   "EGY": [
+    "fairfaxtimes.com"
+   ],
+   "IRN": [
+    "7kanal.co.il",
+    "euobserver.com"
+   ],
+   "KOR": [
+    "freemalaysiatoday.com",
+    "m24.ru"
+   ],
+   "PSE": [
+    "euobserver.com"
+   ],
+   "TUN": [
+    "aawsat.com"
+   ],
+   "UKR": [
+    "aftenposten.no",
+    "aljazeera.net",
+    "freemalaysiatoday.com",
+    "newsbomb.gr",
+    "ria.ru",
+    "unian.net",
+    "ziarulprofit.ro"
+   ],
+   "RUS": [
+    "aif.ru",
+    "freemalaysiatoday.com",
+    "korrespondent.net",
+    "ria.ru",
+    "unian.net",
+    "unian.ua"
+   ],
+   "DJI": [
+    "indiatimes.com"
+   ],
+   "PRY": [
+    "ultimahora.com"
+   ],
+   "POL": [
+    "financiarul.ro"
+   ],
+   "SOM": [
+    "horseedmedia.net"
+   ],
+   "CMR": [
+    "fakt.pl"
+   ],
+   "COL": [
+    "okaz.com.sa"
+   ],
+   "CYN": [
+    "rodiaki.gr"
+   ],
+   "DNK": [
+    "origo.hu"
+   ],
+   "HUN": [
+    "origo.hu"
+   ],
+   "SWE": [
+    "laregion.es"
+   ],
+   "CAN": [
+    "andhrajyothy.com"
+   ],
+   "VEN": [
+    "shorouknews.com"
+   ]
+  },
+  "20261211090000": {
+   "RUS": [
+    "danas.rs",
+    "glas-javnosti.rs",
+    "glas-slavonije.hr",
+    "hngn.com",
+    "ibtimes.co.uk",
+    "lapresse.it",
+    "news.az",
+    "ria.ru",
+    "vesti.az",
+    "voruta.lt"
+   ],
+   "UKR": [
+    "20minutos.es",
+    "glavcom.ua",
+    "haberler.com",
+    "hngn.com",
+    "lapresse.it",
+    "news.az",
+    "ostro.org",
+    "unian.ua",
+    "vesti.az"
+   ],
+   "BGD": [
+    "dailynayadiganta.com",
+    "moneycontrol.com"
+   ],
+   "PAK": [
+    "dailynayadiganta.com",
+    "indiagazette.com",
+    "moneycontrol.com",
+    "tribune.com.pk"
+   ],
+   "IND": [
+    "moneycontrol.com",
+    "thehindu.com",
+    "thehitavada.com"
+   ],
+   "CAN": [
+    "orangeville.com"
+   ],
+   "USA": [
+    "hngn.com",
+    "news.az",
+    "techcrunch.com"
+   ],
+   "ISR": [
+    "bloknot.ru",
+    "bokra.net",
+    "dailynayadiganta.com",
+    "kmib.co.kr",
+    "naslovi.net",
+    "techcrunch.com",
+    "thepressproject.gr"
+   ],
+   "TUR": [
+    "haberler.com",
+    "hurriyetdailynews.com"
+   ],
+   "GBR": [
+    "aol.co.uk",
+    "glas-slavonije.hr",
+    "hngn.com"
+   ],
+   "PHL": [
+    "bulatlat.com"
+   ],
+   "AFG": [
+    "techcrunch.com"
+   ],
+   "LBN": [
+    "irishtimes.com"
+   ],
+   "IRL": [
+    "irishtimes.com"
+   ],
+   "FRA": [
+    "business-standard.com"
+   ],
+   "CHN": [
+    "news.az"
+   ],
+   "FIN": [
+    "glas-slavonije.hr",
+    "hngn.com"
+   ],
+   "ITA": [
+    "bloknot.ru",
+    "lapresse.it"
+   ],
+   "LTU": [
+    "voruta.lt"
+   ],
+   "COL": [
+    "antaranews.com",
+    "larepublica.co"
+   ],
+   "DEU": [
+    "unian.ua"
+   ],
+   "TUN": [
+    "tercerainformacion.es"
+   ],
+   "SWE": [
+    "diariovasco.com"
+   ],
+   "IRN": [
+    "dailynayadiganta.com"
+   ],
+   "JPN": [
+    "kmib.co.kr"
+   ],
+   "MEX": [
+    "com.bo"
+   ]
+  },
+  "20261211084500": {
+   "GBR": [
+    "dnevno.hr",
+    "edp24.co.uk"
+   ],
+   "RUS": [
+    "5.ua",
+    "cedarnews.net",
+    "cyprus-mail.com",
+    "danas.rs",
+    "euronews.com",
+    "expert.ru",
+    "haqqin.az",
+    "israelinfo.co.il",
+    "kathimerini.gr",
+    "rte.ie",
+    "unian.net"
+   ],
+   "UKR": [
+    "5.ua",
+    "cyprus-mail.com",
+    "dialog.ua",
+    "euronews.com",
+    "israelinfo.co.il",
+    "kiev.ua",
+    "navabharat.com",
+    "rte.ie",
+    "ukrinform.ua",
+    "vz.ru"
+   ],
+   "USA": [
+    "arkansasonline.com",
+    "bbc.co.uk",
+    "geo.tv",
+    "kathimerini.gr",
+    "kitv.com",
+    "liputan6.com",
+    "magnoliareporter.com",
+    "nbcbayarea.com",
+    "nbcwashington.com",
+    "rte.ie",
+    "swissinfo.ch",
+    "tamatoledonews.com"
+   ],
+   "CHN": [
+    "kathimerini.gr",
+    "tamatoledonews.com"
+   ],
+   "CHE": [
+    "swissinfo.ch"
+   ],
+   "CUB": [
+    "bbc.co.uk"
+   ],
+   "FRA": [
+    "euronews.com",
+    "panchjanya.com"
+   ],
+   "AGO": [
+    "bbc.co.uk"
+   ],
+   "ISR": [
+    "24sata.hr",
+    "arkansasonline.com",
+    "haberler.com",
+    "kathimerini.gr"
+   ],
+   "ETH": [
+    "bbc.co.uk"
+   ],
+   "JAM": [
+    "eturbonews.com"
+   ],
+   "NGA": [
+    "haberaktuel.com",
+    "premiumtimesng.com"
+   ],
+   "DEU": [
+    "arkansasonline.com",
+    "ilmessaggero.it",
+    "wsws.org"
+   ],
+   "NLD": [
+    "wsws.org"
+   ],
+   "CAN": [
+    "brandonsun.com"
+   ],
+   "PHL": [
+    "rappler.com"
+   ],
+   "SWE": [
+    "961theeagle.com"
+   ],
+   "FIN": [
+    "cyprus-mail.com",
+    "iltalehti.fi"
+   ],
+   "SOM": [
+    "arkansasonline.com"
+   ],
+   "VEN": [
+    "bbc.co.uk"
+   ],
+   "JPN": [
+    "albayan.ae",
+    "ilyo.co.kr",
+    "insight.co.kr",
+    "topky.sk"
+   ],
+   "AFG": [
+    "khaama.com"
+   ],
+   "BGD": [
+    "indiatimes.com",
+    "panchjanya.com"
+   ],
+   "IRN": [
+    "newpost.gr"
+   ],
+   "KOR": [
+    "ilyo.co.kr"
+   ],
+   "GRC": [
+    "chosun.com"
+   ],
+   "IND": [
+    "panchjanya.com"
+   ],
+   "TUR": [
+    "sabah.com.tr"
+   ],
+   "MEX": [
+    "alcalorpolitico.com"
+   ],
+   "LBY": [
+    "1prime.ru"
+   ]
+  },
+  "20261212030000": {
+   "IND": [
+    "indiatimes.com"
+   ],
+   "NGA": [
+    "thesun.ng"
+   ],
+   "USA": [
+    "eurasiareview.com",
+    "fox5dc.com",
+    "lawofficer.com",
+    "nbcdfw.com",
+    "newschannel9.com",
+    "wbko.com"
+   ],
+   "ETH": [
+    "eurasiareview.com"
+   ],
+   "KOS": [
+    "eurasiareview.com"
+   ],
+   "CHN": [
+    "eurasiareview.com"
+   ],
+   "CUB": [
+    "newyorkstatesman.com"
+   ],
+   "VEN": [
+    "newyorkstatesman.com"
+   ],
+   "SAU": [
+    "eurasiareview.com"
+   ]
+  },
+  "20261212024500": {
+   "USA": [
+    "applevalleynewsnow.com",
+    "edaily.co.kr",
+    "houstonpublicmedia.org",
+    "middleeasteye.net",
+    "nbcnews.com",
+    "philstar.com",
+    "rawstory.com",
+    "sindonews.com",
+    "stlamerican.com",
+    "usmagazine.com",
+    "workerscompensation.com"
+   ],
+   "SYR": [
+    "wrp.org.uk"
+   ],
+   "IND": [
+    "indiatimes.com"
+   ],
+   "YEM": [
+    "middleeasteye.net",
+    "wrp.org.uk"
+   ],
+   "SOM": [
+    "rawstory.com"
+   ],
+   "IRN": [
+    "mail.ru",
+    "middleeasteye.net",
+    "vz.ru"
+   ],
+   "ISR": [
+    "middleeasteye.net"
+   ],
+   "BRA": [
+    "perfil.com"
+   ],
+   "MNE": [
+    "perfil.com"
+   ],
+   "CHN": [
+    "hankookilbo.com"
+   ],
+   "MEX": [
+    "laopcion.com.mx"
+   ],
+   "PAN": [
+    "com.pa"
+   ],
+   "TUN": [
+    "prealpina.it"
+   ],
+   "NIC": [
+    "extra.ec"
+   ],
+   "SWE": [
+    "extra.ec"
+   ],
+   "CUB": [
+    "periodistadigital.com"
+   ],
+   "PER": [
+    "canaln.pe"
+   ],
+   "SLV": [
+    "almomento.net"
+   ],
+   "RUS": [
+    "mail.ru"
+   ]
+  },
+  "20261212023000": {
+   "GBR": [
+    "co.tt",
+    "dailykos.com",
+    "express.co.uk",
+    "haberler.com",
+    "tiempodesanjuan.com",
+    "tribunaonline.com.br"
+   ],
+   "USA": [
+    "alaskasnewssource.com",
+    "comicbook.com",
+    "dailygazette.com",
+    "dailykos.com",
+    "dailymail.com",
+    "elimparcial.com",
+    "iraqsun.com",
+    "komonews.com",
+    "kwch.com",
+    "mercopress.com",
+    "mynews4.com",
+    "reflector.com",
+    "wsmv.com"
+   ],
+   "CHN": [
+    "dailymail.com"
+   ],
+   "IND": [
+    "indiagazette.com",
+    "indiatimes.com"
+   ],
+   "PHL": [
+    "net.ph"
+   ],
+   "NGA": [
+    "dakaractu.com",
+    "thisdaylive.com"
+   ],
+   "TTO": [
+    "co.tt"
+   ],
+   "TUR": [
+    "wapt.com"
+   ],
+   "FRA": [
+    "mansheet.net",
+    "notretemps.com"
+   ],
+   "BOL": [
+    "lasillarota.com"
+   ],
+   "GRC": [
+    "thepaper.gr"
+   ],
+   "BGR": [
+    "thepaper.gr"
+   ],
+   "COL": [
+    "pulzo.com",
+    "vanguardia.com"
+   ],
+   "MEX": [
+    "critica.com.mx",
+    "lasillarota.com"
+   ],
+   "ESP": [
+    "dakaractu.com"
+   ],
+   "UKR": [
+    "ziarulnational.md"
+   ],
+   "RUS": [
+    "russiatoday.ru",
+    "ziarulnational.md"
+   ],
+   "NZL": [
+    "ziarulnational.md"
+   ],
+   "YEM": [
+    "inewsgr.com"
+   ]
+  },
+  "20261212021500": {
+   "USA": [
+    "arabherald.com",
+    "breitbart.com",
+    "capitalpress.com",
+    "dailygazette.com",
+    "fox32chicago.com",
+    "fox6now.com",
+    "hightimes.com",
+    "idahopress.com",
+    "ign.com",
+    "japantoday.com",
+    "justsecurity.org",
+    "kob.com",
+    "liputan6.com",
+    "moneycontrol.com",
+    "mynewsla.com",
+    "newspressnow.com",
+    "winnipegfreepress.com"
+   ],
+   "ISR": [
+    "breitbart.com",
+    "hindustantimes.com"
+   ],
+   "BGR": [
+    "novinite.com"
+   ],
+   "CAN": [
+    "cbc.ca"
+   ],
+   "IRN": [
+    "cbc.ca",
+    "eldiariodechihuahua.mx"
+   ],
+   "NGA": [
+    "liputan6.com",
+    "punchng.com"
+   ],
+   "ESP": [
+    "fox32chicago.com",
+    "lasexta.com"
+   ],
+   "IND": [
+    "moneycontrol.com"
+   ],
+   "LBN": [
+    "breitbart.com"
+   ],
+   "KEN": [
+    "mynewsla.com"
+   ],
+   "IDN": [
+    "abc.net.au",
+    "antaranews.com",
+    "merdeka.com"
+   ],
+   "SAU": [
+    "peakoil.com"
+   ],
+   "YEM": [
+    "peakoil.com"
+   ],
+   "SYR": [
+    "arabnews.com"
+   ],
+   "RUS": [
+    "peakoil.com"
+   ],
+   "MNE": [
+    "quadratin.com.mx"
+   ],
+   "BRA": [
+    "net.br"
+   ],
+   "GBR": [
+    "mk.ru"
+   ],
+   "CHN": [
+    "xinhuanet.com"
+   ],
+   "TWN": [
+    "jagran.com"
+   ]
+  },
+  "20261212020000": {
+   "CAN": [
+    "lasvegassun.com",
+    "skaikritis.gr"
+   ],
+   "USA": [
+    "co.nz",
+    "dailymail.com",
+    "enikos.gr",
+    "fox13seattle.com",
+    "fox35orlando.com",
+    "froggyweb.com",
+    "glavcom.ua",
+    "kwtx.com",
+    "nbcchicago.com",
+    "theconservativetreehouse.com",
+    "theintercept.com",
+    "tpr.org",
+    "upr.org",
+    "wctrib.com",
+    "wishtv.com",
+    "wisn.com",
+    "wlky.com",
+    "wnd.com",
+    "wtvm.com"
+   ],
+   "UKR": [
+    "batonrougepost.com"
+   ],
+   "YEM": [
+    "lasvegassun.com"
+   ],
+   "EGY": [
+    "progressive.org"
+   ],
+   "GBR": [
+    "dailymail.com"
+   ],
+   "ESP": [
+    "rte.ie"
+   ],
+   "FRA": [
+    "dailymail.com"
+   ],
+   "ISR": [
+    "apa.az",
+    "lasvegassun.com",
+    "notimerica.com",
+    "raya.ps",
+    "yalibnan.com"
+   ],
+   "RUS": [
+    "batonrougepost.com",
+    "lenta.ru"
+   ],
+   "SAU": [
+    "lasvegassun.com"
+   ],
+   "AFG": [
+    "lactualite.com"
+   ],
+   "ARG": [
+    "radiopolar.com"
+   ],
+   "TUR": [
+    "kosmoslarissa.gr",
+    "skaikritis.gr"
+   ],
+   "IND": [
+    "skaikritis.gr"
+   ],
+   "KOR": [
+    "pressian.com"
+   ],
+   "NZL": [
+    "republika.co.id"
+   ],
+   "LVA": [
+    "tvnet.lv"
+   ],
+   "MEX": [
+    "diario.mx"
+   ],
+   "SWE": [
+    "elvocero.com"
+   ]
+  },
+  "20261212014500": {
+   "USA": [
+    "abc7chicago.com",
+    "aol.co.uk",
+    "cedarnews.net",
+    "foxnews.com",
+    "freemalaysiatoday.com",
+    "hanfordsentinel.com",
+    "ironmountaindailynews.com",
+    "kimt.com",
+    "komu.com",
+    "ktvu.com",
+    "news9.com",
+    "turnto10.com",
+    "wjla.com",
+    "wptf.com"
+   ],
+   "UKR": [
+    "cedarnews.net",
+    "freemalaysiatoday.com",
+    "kyivpost.com",
+    "xinhuanet.com",
+    "ziare.com"
+   ],
+   "DEU": [
+    "villagevoice.com"
+   ],
+   "GTM": [
+    "amren.com"
+   ],
+   "ISR": [
+    "aljazeera.net",
+    "nhgazette.com"
+   ],
+   "RUS": [
+    "aftonbladet.se",
+    "cedarnews.net",
+    "kyivpost.com",
+    "toonippo.co.jp",
+    "ziare.com"
+   ],
+   "ITA": [
+    "bbc.co.uk"
+   ],
+   "IRL": [
+    "bbc.co.uk"
+   ],
+   "OMN": [
+    "vesti.ru"
+   ],
+   "MEX": [
+    "criteriohidalgo.com",
+    "diarioportal.com",
+    "globalmedia.mx",
+    "noticiassin.com",
+    "sdpnoticias.com"
+   ],
+   "BRA": [
+    "eluniverso.com",
+    "em.com.br"
+   ],
+   "IRN": [
+    "lasprovincias.es"
+   ],
+   "COL": [
+    "globalmedia.mx"
+   ],
+   "CAN": [
+    "globalmedia.mx"
+   ],
+   "MUS": [
+    "globalmedia.mx"
+   ],
+   "ARG": [
+    "clarin.com"
+   ],
+   "LBN": [
+    "aztagdaily.com"
+   ],
+   "IND": [
+    "tarunmitra.in"
+   ],
+   "SWE": [
+    "elcorreo.com"
+   ],
+   "HTI": [
+    "lajornadadeoriente.com.mx"
+   ],
+   "SLV": [
+    "lajornadadeoriente.com.mx"
+   ],
+   "CHN": [
+    "news.cn"
+   ],
+   "PRT": [
+    "observador.pt"
+   ]
+  },
+  "20261212013000": {
+   "USA": [
+    "abc6onyourside.com",
+    "bostonherald.com",
+    "chattanoogan.com",
+    "citizensvoice.com",
+    "cleveland19.com",
+    "foxnews.com",
+    "hawaiinewsnow.com",
+    "indiatimes.com",
+    "newyorktelegraph.com",
+    "nwaonline.com",
+    "radaronline.com",
+    "radioseoul1650.com",
+    "semana.com",
+    "texastribune.org",
+    "upnorthlive.com",
+    "wvasfm.org"
+   ],
+   "CHL": [
+    "citizensvoice.com"
+   ],
+   "BEL": [
+    "bbc.co.uk"
+   ],
+   "IND": [
+    "indiatimes.com"
+   ],
+   "IRL": [
+    "bostonherald.com"
+   ],
+   "MEX": [
+    "louisianaradionetwork.com"
+   ],
+   "ROU": [
+    "chattanoogan.com"
+   ],
+   "JPN": [
+    "chattanoogan.com"
+   ],
+   "LBY": [
+    "chattanoogan.com"
+   ],
+   "VEN": [
+    "freemalaysiatoday.com"
+   ],
+   "RUS": [
+    "24-ore.com",
+    "chattanoogan.com",
+    "clarin.com",
+    "radaronline.com",
+    "ria.ru",
+    "wp.pl"
+   ],
+   "HND": [
+    "texastribune.org"
+   ],
+   "IRN": [
+    "foxnews.com"
+   ],
+   "NGA": [
+    "crossmap.com"
+   ],
+   "COL": [
+    "eltiempo.com",
+    "semana.com"
+   ],
+   "ISR": [
+    "maariv.co.il"
+   ],
+   "ITA": [
+    "bsnews.it"
+   ],
+   "GBR": [
+    "ria.ru"
+   ],
+   "NIC": [
+    "xinhuanet.com"
+   ],
+   "SWE": [
+    "ellitoral.com.ar",
+    "nyheter24.se"
+   ],
+   "BOL": [
+    "abc.es"
+   ],
+   "OMN": [
+    "ria.ru"
+   ],
+   "SAU": [
+    "life.ru"
+   ],
+   "HTI": [
+    "com.do"
+   ],
+   "UKR": [
+    "24-ore.com",
+    "elmundo.es",
+    "suedtirolnews.it"
+   ]
+  },
+  "20261212011500": {
+   "USA": [
+    "14news.com",
+    "americansongwriter.com",
+    "bbc.co.uk",
+    "beritasatu.com",
+    "eater.com",
+    "klcc.org",
+    "lbc.co.uk",
+    "newsweek.com",
+    "ntn24.com",
+    "santafenewmexican.com",
+    "thefederalist.com",
+    "wcvb.com",
+    "wdbj7.com",
+    "webindia123.com",
+    "wkbw.com",
+    "wpr.org",
+    "wrrv.com",
+    "wtaq.com",
+    "wvtm13.com"
+   ],
+   "NPL": [
+    "co.nz"
+   ],
+   "CAN": [
+    "voiceonline.com"
+   ],
+   "CHN": [
+    "thefederalist.com"
+   ],
+   "RWA": [
+    "africa.com"
+   ],
+   "VNM": [
+    "legalinsurrection.com"
+   ],
+   "MEX": [
+    "santafenewmexican.com"
+   ],
+   "COG": [
+    "africa.com"
+   ],
+   "UKR": [
+    "daily.com.ua",
+    "lenta.ru",
+    "mail.ru",
+    "republika.co.id",
+    "santafenewmexican.com",
+    "zocalo.com.mx"
+   ],
+   "GBR": [
+    "americansongwriter.com",
+    "eater.com",
+    "lenta.ru"
+   ],
+   "JOR": [
+    "wvtm13.com"
+   ],
+   "VEN": [
+    "thefederalist.com"
+   ],
+   "ESP": [
+    "infobae.com"
+   ],
+   "RUS": [
+    "daily.com.ua",
+    "sopitas.com"
+   ],
+   "IDN": [
+    "beritasatu.com"
+   ],
+   "IND": [
+    "indiatimes.com"
+   ],
+   "FRA": [
+    "francesoir.fr",
+    "haqqin.az"
+   ],
+   "IRN": [
+    "globo.com",
+    "jang.com.pk"
+   ],
+   "ISR": [
+    "globo.com"
+   ],
+   "PAN": [
+    "com.pa"
+   ],
+   "SAU": [
+    "alquds.com"
+   ]
+  },
+  "20261212010000": {
+   "CHN": [
+    "novinky.cz"
+   ],
+   "COL": [
+    "eltiempo.com"
+   ],
+   "UKR": [
+    "elespectador.com",
+    "kv.com.ua",
+    "zazoom.it"
+   ],
+   "GBR": [
+    "albeu.com",
+    "dv.is",
+    "gazeta.pl"
+   ],
+   "USA": [
+    "diariopopular.com.ar",
+    "haberts.com",
+    "in.gr",
+    "republika.co.id",
+    "rtn.ch",
+    "vz.ru"
+   ],
+   "RUS": [
+    "mail.ru",
+    "vol.at",
+    "zazoom.it"
+   ],
+   "ISR": [
+    "mail.ru",
+    "republika.co.id"
+   ],
+   "ITA": [
+    "ilmessaggero.it",
+    "zazoom.it"
+   ],
+   "PAN": [
+    "almomento.net"
+   ],
+   "SAU": [
+    "mail.ru"
+   ],
+   "VEN": [
+    "lapatria.com"
+   ]
+  }
+ },
+ "ultimo_archivo": "20261212033000"
+}

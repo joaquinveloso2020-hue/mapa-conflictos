@@ -1,0 +1,73 @@
+{
+ "cand-JPN": {
+  "id": "cand-JPN",
+  "pais": "JPN",
+  "nombre": "Actividad armada reportada en Japón",
+  "estado": "respaldo_suficiente",
+  "primera_deteccion": "2026-12-12T03:48:06.453929+00:00",
+  "ultima_deteccion": "2026-12-12T03:48:06.453929+00:00",
+  "senal_gdelt_dominios": 24,
+  "senal_gdelt_franjas": 18,
+  "origenes_independientes": 10,
+  "origenes_extranjeros": 3,
+  "dias_con_cobertura": 4,
+  "articulos": [
+   "0373d850585acea9",
+   "cc93ef718d142c77",
+   "42f038b64c288fd8",
+   "0431664132d6c4bb",
+   "80ad697cfecfe56d",
+   "3125562dec125178",
+   "62c22cf7a0535678",
+   "5a67b79983ae121c"
+  ],
+  "reglas": "Señal GDELT: 24 dominios en 18 franjas; artículos: 10 orígenes (3 de otros países) en 4 día(s)."
+ },
+ "cand-DEU": {
+  "id": "cand-DEU",
+  "pais": "DEU",
+  "nombre": "Actividad armada reportada en Alemania",
+  "estado": "respaldo_suficiente",
+  "primera_deteccion": "2026-12-11T10:36:05.410880+00:00",
+  "ultima_deteccion": "2026-12-12T03:48:06.453929+00:00",
+  "senal_gdelt_dominios": 35,
+  "senal_gdelt_franjas": 25,
+  "origenes_independientes": 7,
+  "origenes_extranjeros": 3,
+  "dias_con_cobertura": 3,
+  "articulos": [
+   "8de67d59de6d025b",
+   "9e2ceca3f9b5f36f",
+   "9259a9f9dd8d97da",
+   "1a23546ada390a44",
+   "6c77f244a7b27097",
+   "67f0caa308ce8bcd",
+   "4da59690ae6be199"
+  ],
+  "reglas": "Señal GDELT: 35 dominios en 25 franjas; artículos: 7 orígenes (3 de otros países) en 3 día(s)."
+ },
+ "cand-FRA": {
+  "id": "cand-FRA",
+  "pais": "FRA",
+  "nombre": "Actividad armada reportada en Francia",
+  "estado": "respaldo_suficiente",
+  "primera_deteccion": "2026-12-10T20:20:44.707917+00:00",
+  "ultima_deteccion": "2026-12-12T03:48:06.453929+00:00",
+  "senal_gdelt_dominios": 39,
+  "senal_gdelt_franjas": 29,
+  "origenes_independientes": 44,
+  "origenes_extranjeros": 31,
+  "dias_con_cobertura": 3,
+  "articulos": [
+   "2d0285234d96e910",
+   "67809cac9ea6483a",
+   "48dcc5b135775437",
+   "dd6188761c1cdec7",
+   "9dbfe446938bbd42",
+   "c0d597860e86ac70",
+   "36ad5d9e3a762793",
+   "78280f4162bde06c"
+  ],
+  "reglas": "Señal GDELT: 39 dominios en 29 franjas; artículos: 44 orígenes (31 de otros países) en 3 día(s)."
+ }
+}
