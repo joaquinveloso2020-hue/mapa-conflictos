@@ -1,0 +1,188 @@
+{
+ "generado": "2026-12-26T14:51:11.488040+00:00",
+ "ciclo_id": "202612261451",
+ "advertencias": [
+  "6416 titulares de GDELT en otros idiomas no se tradujeron por el tope del ciclo",
+  "Sin modelo de traducción para: bs, guj, hr, hy, kan, mal, mk, pan, sr, ta, te"
+ ],
+ "errores": [],
+ "etapas": {
+  "reglas": {
+   "ok": true,
+   "segundos": 0.0
+  },
+  "modelos": {
+   "ok": true,
+   "segundos": 0.0
+  },
+  "rss": {
+   "ok": true,
+   "segundos": 4.6
+  },
+  "gdelt": {
+   "ok": true,
+   "segundos": 5.4
+  },
+  "incorporar": {
+   "ok": true,
+   "segundos": 0.1
+  },
+  "pivote_ingles": {
+   "ok": true,
+   "segundos": 32.1
+  },
+  "pivote_es_en": {
+   "ok": true,
+   "segundos": 16.3
+  },
+  "clasificar": {
+   "ok": true,
+   "segundos": 14.7
+  },
+  "traducir_espanol": {
+   "ok": true,
+   "segundos": 29.4
+  },
+  "enriquecer": {
+   "ok": true,
+   "segundos": 0.6
+  },
+  "agrupar": {
+   "ok": true,
+   "segundos": 0.9
+  },
+  "vistas": {
+   "ok": true,
+   "segundos": 0.1
+  },
+  "descubrir": {
+   "ok": true,
+   "segundos": 0.0
+  },
+  "traducir_candidatos": {
+   "ok": true,
+   "segundos": 1.5
+  },
+  "elecciones": {
+   "ok": true,
+   "segundos": 0.2
+  },
+  "telegram": {
+   "ok": true,
+   "segundos": 0.0
+  },
+  "publicar": {
+   "ok": true,
+   "segundos": 0.2
+  }
+ },
+ "gdelt": {
+  "ultimo_archivo": "20261226144500",
+  "archivos_ok": 32,
+  "archivos_pendientes": 16,
+  "archivos_faltantes": 0,
+  "registros_gkg": 17532,
+  "filas_invalidas": 4,
+  "errores": [],
+  "cita": "The GDELT Project (https://www.gdeltproject.org/)"
+ },
+ "ciclo_ok": true,
+ "ultimo_exito": "2026-12-26T14:51:11.488040+00:00",
+ "resumen_fuentes": {
+  "total": 53,
+  "ok": 53,
+  "error": 0,
+  "bloqueadas": 0
+ },
+ "traduccion": {
+  "motor": "Argos Translate (modelos abiertos ejecutados localmente)",
+  "traducidos": 2484,
+  "desde_cache": 43,
+  "fallidos": 0,
+  "sin_modelo": [
+   "bs",
+   "guj",
+   "hr",
+   "hy",
+   "kan",
+   "mal",
+   "mk",
+   "pan",
+   "sr",
+   "ta",
+   "te"
+  ],
+  "errores": [],
+  "modelos_instalados": [
+   "ar_en",
+   "bg_en",
+   "bn_en",
+   "ca_en",
+   "cs_en",
+   "da_en",
+   "de_en",
+   "el_en",
+   "en_es",
+   "es_en",
+   "et_en",
+   "fa_en",
+   "fi_en",
+   "fr_en",
+   "gl_en",
+   "he_en",
+   "hi_en",
+   "hu_en",
+   "id_en",
+   "it_en",
+   "ja_en",
+   "ko_en",
+   "lt_en",
+   "lv_en",
+   "ms_en",
+   "nb_en",
+   "nl_en",
+   "pl_en",
+   "pt_en",
+   "pt_es",
+   "ro_en",
+   "ru_en",
+   "sk_en",
+   "sl_en",
+   "sq_en",
+   "sv_en",
+   "sw_en",
+   "th_en",
+   "tr_en",
+   "uk_en",
+   "ur_en",
+   "vi_en",
+   "zh_en"
+  ]
+ },
+ "articulos_nuevos": 9896,
+ "articulos_asignados": 773,
+ "eventos_72h": 2904,
+ "conflictos_registro": 50,
+ "elecciones": {
+  "actualizado": "2026-12-26T14:51:11.488040+00:00",
+  "consultado": true,
+  "proximas": 51,
+  "sin_ubicar": [],
+  "duplicados_omitidos": 0,
+  "errores": []
+ },
+ "telegram": {
+  "configurado": false,
+  "vinculado": false,
+  "enviados_ciclo": 0,
+  "errores": []
+ },
+ "duracion_s": 106.0,
+ "publicado": {
+  "eventos": 2004,
+  "articulos": 3857,
+  "candidatos": 10,
+  "elecciones": 51
+ },
+ "fuentes_con_error": []
+}
