@@ -1,0 +1,74 @@
+{
+ "cand-FRA": {
+  "id": "cand-FRA",
+  "pais": "FRA",
+  "nombre": "Actividad armada reportada en Francia",
+  "estado": "respaldo_suficiente",
+  "primera_deteccion": "2026-12-30T18:33:12.437319+00:00",
+  "ultima_deteccion": "2027-01-02T17:10:37.572734+00:00",
+  "senal_gdelt_dominios": 50,
+  "senal_gdelt_franjas": 36,
+  "origenes_independientes": 20,
+  "origenes_extranjeros": 9,
+  "dias_con_cobertura": 4,
+  "articulos": [
+   "329413f040c163f1",
+   "c729d6f3595e32c5",
+   "9b9231fb48d76ffc",
+   "7903d3625ad54d7d",
+   "eb6596656c72929b",
+   "7aafd986de3da2e6",
+   "9af52b2f1499ccac",
+   "469193ca25e6c8ed"
+  ],
+  "reglas": "Señal GDELT: 50 dominios en 36 franjas; artículos: 20 orígenes (9 de otros países) en 4 día(s)."
+ },
+ "cand-TUR": {
+  "id": "cand-TUR",
+  "pais": "TUR",
+  "nombre": "Actividad armada reportada en Turquía",
+  "estado": "respaldo_suficiente",
+  "primera_deteccion": "2026-12-31T14:20:08.558651+00:00",
+  "ultima_deteccion": "2027-01-02T17:10:37.572734+00:00",
+  "senal_gdelt_dominios": 35,
+  "senal_gdelt_franjas": 29,
+  "origenes_independientes": 35,
+  "origenes_extranjeros": 12,
+  "dias_con_cobertura": 4,
+  "articulos": [
+   "6c2eb0face139660",
+   "71c6e0bc05522172",
+   "06d4280ae3706e32",
+   "9b254c9b9a74daea",
+   "011ec3a931431e13",
+   "a9da1c54e8a9cdf3",
+   "6b889b709b3dfa18",
+   "c37c88d62924c861"
+  ],
+  "reglas": "Señal GDELT: 35 dominios en 29 franjas; artículos: 35 orígenes (12 de otros países) en 4 día(s)."
+ },
+ "cand-DEU": {
+  "id": "cand-DEU",
+  "pais": "DEU",
+  "nombre": "Actividad armada reportada en Alemania",
+  "estado": "respaldo_suficiente",
+  "primera_deteccion": "2026-12-30T18:33:12.437319+00:00",
+  "ultima_deteccion": "2027-01-02T17:10:37.572734+00:00",
+  "senal_gdelt_dominios": 46,
+  "senal_gdelt_franjas": 33,
+  "origenes_independientes": 43,
+  "origenes_extranjeros": 21,
+  "dias_con_cobertura": 4,
+  "articulos": [
+   "0c705a01ecafa1a7",
+   "fcc0ca587f64f5b7",
+   "affad254f215f2c3",
+   "615791a6d4143809",
+   "7df8782515dc675c",
+   "674ca9bfd04e75a5",
+   "8c1b18f64a38a510",
+   "8b66c2656bc6075a"
+  ],
+  "reglas": "Señal GDELT: 46 dominios en 33 franjas; artículos: 43 orígenes (21 de otros países) en 4 día(s)."
+ }
+}

@@ -1,0 +1,636 @@
+{
+ "anios": {
+  "2027": {
+   "revid": 1394326481,
+   "titulo": "2027 national electoral calendar",
+   "obtenido": "2027-01-02T17:10:37.572734+00:00",
+   "entradas": [
+    {
+     "pais_en": "Nigeria",
+     "territorio": false,
+     "cargos_en": "President, Senate and House of Representatives",
+     "articulo": "2027 Nigerian presidential election",
+     "fuentes": [],
+     "fecha": "2027-01-16",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Kyrgyzstan",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 Kyrgyz presidential election",
+     "fuentes": [
+      "https://timesca.com/kyrgyzstan-sets-date-for-2027-presidential-election/"
+     ],
+     "fecha": "2027-01-27",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Fiji",
+     "territorio": false,
+     "cargos_en": "Parliament and Constitutional referendum",
+     "articulo": "2027 Fijian general election",
+     "fuentes": [
+      "https://fijisun.com.fj/news/nation/general-election-and-referendum-set-for-february-3"
+     ],
+     "fecha": "2027-02-03",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Cameroon",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Cameroonian parliamentary election",
+     "fuentes": [
+      "https://panafricanvisions.com/2026/07/cameroon-sdf-rejects-any-delay-to-legislative-and-municipal-elections/",
+      "https://allafrica.com/view/group/main/main/id/00098784.html"
+     ],
+     "fecha": "2027-02-07",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "South Sudan",
+     "territorio": false,
+     "cargos_en": "President, Assembly and Council of States",
+     "articulo": "2027 South Sudanese general election",
+     "fuentes": [
+      "https://www.aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february"
+     ],
+     "fecha": "2027-02-11",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Mongolia",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 Mongolian presidential election",
+     "fuentes": [
+      "https://montsame.mn/en/article/ESWlbzg_KGS70s3nbTHr4"
+     ],
+     "fecha": "2027-02-25",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "El Salvador",
+     "territorio": false,
+     "cargos_en": "President and Legislative Assembly",
+     "articulo": "2027 Salvadoran presidential election",
+     "fuentes": [
+      "https://lanoticiasv.com/el-tse-reafirma-que-las-elecciones-de-2027-se-realizaran-el-28-de-febrero/"
+     ],
+     "fecha": "2027-02-28",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Micronesia",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Micronesian general election",
+     "fuentes": [],
+     "fecha": "2027-03-02",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Estonia",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Estonian parliamentary election",
+     "fuentes": [],
+     "fecha": "2027-03-07",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Gambia",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Gambian parliamentary election",
+     "fuentes": [
+      "https://www.africa-press.net/gambia/all-news/iec-announces-2026-2027-election-dates"
+     ],
+     "fecha": "2027-04-10",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "France",
+     "territorio": false,
+     "cargos_en": "President (1st round)",
+     "articulo": "2027 French presidential election",
+     "fuentes": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F34852/5_0?lang=en"
+     ],
+     "fecha": "2027-04-11",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Finland",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Finnish parliamentary election",
+     "fuentes": [
+      "https://vaalit.fi/en/schedule-in-the-parliamentary-elections"
+     ],
+     "fecha": "2027-04-18",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Burundi",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 Burundian presidential election",
+     "fuentes": [
+      "https://burundi-news.com/articles/en/ceni-unveils-2027-presidential-election-calendar.html"
+     ],
+     "fecha": "2027-05-03",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Mexico",
+     "territorio": false,
+     "cargos_en": "Chamber of Deputies",
+     "articulo": "2027 Mexican legislative election",
+     "fuentes": [
+      "https://www.infobae.com/mexico/2025/12/08/elecciones-2027-estos-son-los-perfiles-que-comienzan-a-perfilarse-como-favoritos/"
+     ],
+     "fecha": "2027-06-06",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Papua New Guinea",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "Next Papua New Guinean general election",
+     "fuentes": [
+      "https://www.businessadvantagepng.com/papua-new-guinea-national-general-election-2027/"
+     ],
+     "fecha": "2027-06-19",
+     "fin": "2027-07-02",
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Guatemala",
+     "territorio": false,
+     "cargos_en": "President and Congress",
+     "articulo": "2027 Guatemalan general election",
+     "fuentes": [
+      "https://www.prensalibre.com/guatemala/politica/elecciones-2027-cuando-sera-la-primera-y-segunda-vuelta-cuando-aplicara-la-ley-seca-y-otras-fechas-importantes/"
+     ],
+     "fecha": "2027-06-27",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Montenegro",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Montenegrin parliamentary election",
+     "fuentes": [],
+     "fecha": "2027-06-30",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Haiti",
+     "territorio": false,
+     "cargos_en": "President, Senate and Chamber of Deputies",
+     "articulo": "2027 Haitian general election",
+     "fuentes": [
+      "https://www.france24.com/en/americas/20261007-haiti-postpones-elections-indefinitely-as-gang-violence-hampers-preparations",
+      "https://web.archive.org/web/20261007085133/https://www.france24.com/en/americas/20261007-haiti-postpones-elections-indefinitely-as-gang-violence-hampers-preparations"
+     ],
+     "fecha": "2027-07-18",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Kenya",
+     "territorio": false,
+     "cargos_en": "President, National Assembly and Senate",
+     "articulo": "2027 Kenyan general election",
+     "fuentes": [
+      "https://hivileo.co.ke/iebc-announces-2027-election-date-and-campaign-schedule/"
+     ],
+     "fecha": "2027-08-10",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Angola",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Angolan general election",
+     "fuentes": [
+      "https://vozdeangola.com/politica/item/10135-angolanas-e-angolanos-todos-ao-voto-e-o-lema-das-eleicoes-gerais-de-2027"
+     ],
+     "fecha": "2027-08-24",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Palestine",
+     "territorio": false,
+     "cargos_en": "President and Parliament",
+     "articulo": "2027 Palestinian presidential election",
+     "fuentes": [
+      "https://www.timesofisrael.com/liveblog_entry/abbas-scraps-legislative-election-sets-nov-2027-for-palestinians-to-elect-president-and-legislature/"
+     ],
+     "fecha": "2027-09-11",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Slovakia",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Slovak parliamentary election",
+     "fuentes": [],
+     "fecha": "2027-09-25",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Argentina",
+     "territorio": false,
+     "cargos_en": "President, Senate and Chamber of Deputies",
+     "articulo": "2027 Argentine general election",
+     "fuentes": [],
+     "fecha": "2027-10-24",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Switzerland",
+     "territorio": false,
+     "cargos_en": "Council of States and National Council",
+     "articulo": "2027 Swiss federal election",
+     "fuentes": [
+      "https://www.bk.admin.ch/ch/f/pore/va/vab_1_3_3_1.html",
+      "https://web.archive.org/web/20200812183940/https://www.bk.admin.ch/ch/f/pore/va/vab_1_3_3_1.html"
+     ],
+     "fecha": "2027-10-24",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Marshall Islands",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Marshallese general election",
+     "fuentes": [],
+     "fecha": "2027-11-01",
+     "fin": null,
+     "precision": "mes",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Tunisia",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Tunisian parliamentary election",
+     "fuentes": [],
+     "fecha": "2027-12-01",
+     "fin": null,
+     "precision": "mes",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Andorra",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Andorran parliamentary election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Bahrain",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "Next Bahraini general election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Equatorial Guinea",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Equatorial Guinean parliamentary election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Greece",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Greek parliamentary election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Italy",
+     "territorio": false,
+     "cargos_en": "Chamber of Deputies and Senate",
+     "articulo": "2027 Italian general election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Libya",
+     "territorio": false,
+     "cargos_en": "President and Parliament",
+     "articulo": "Next Libyan presidential election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Lesotho",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "Next Lesotho general election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Madagascar",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 Malagasy presidential election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Poland",
+     "territorio": false,
+     "cargos_en": "Sejm and Senate",
+     "articulo": "2027 Polish parliamentary election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Oman",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Omani general election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Republic of the Congo",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Republic of the Congo parliamentary election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Saint Kitts and Nevis",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Saint Kitts and Nevis general election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Slovenia",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 Slovenian presidential election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Somaliland",
+     "territorio": true,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Somaliland parliamentary election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Tajikistan",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 Tajik presidential election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Timor-Leste",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 East Timorese presidential election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "United Arab Emirates",
+     "territorio": false,
+     "cargos_en": "Parliament",
+     "articulo": "2027 Emirati parliamentary election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "anio": 2027,
+     "indirecta": false
+    },
+    {
+     "pais_en": "Germany",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 German presidential election",
+     "fuentes": [],
+     "fecha": "2027-01-30",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": true
+    },
+    {
+     "pais_en": "India",
+     "territorio": false,
+     "cargos_en": "Council of States",
+     "articulo": "2027 Rajya Sabha elections",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "texto_fecha": "April and October",
+     "anio": 2027,
+     "indirecta": true
+    },
+    {
+     "pais_en": "Albania",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 Albanian presidential election",
+     "fuentes": [],
+     "fecha": null,
+     "fin": null,
+     "precision": "anio",
+     "texto_fecha": "May-June",
+     "anio": 2027,
+     "indirecta": true
+    },
+    {
+     "pais_en": "Netherlands",
+     "territorio": false,
+     "cargos_en": "Senate",
+     "articulo": "Senate (Netherlands)",
+     "fuentes": [],
+     "fecha": "2027-05-24",
+     "fin": null,
+     "precision": "dia",
+     "anio": 2027,
+     "indirecta": true
+    },
+    {
+     "pais_en": "India",
+     "territorio": false,
+     "cargos_en": "President",
+     "articulo": "2027 Indian presidential election",
+     "fuentes": [],
+     "fecha": "2027-07-01",
+     "fin": null,
+     "precision": "mes",
+     "anio": 2027,
+     "indirecta": true
+    }
+   ]
+  },
+  "2028": {
+   "revid": 1394231080,
+   "titulo": "2028 national electoral calendar",
+   "obtenido": "2027-01-02T17:10:37.572734+00:00",
+   "entradas": []
+  }
+ },
+ "consultado": "2027-01-02T17:10:37.572734+00:00",
+ "ultimo_ok": "2027-01-02T17:10:37.572734+00:00"
+}
